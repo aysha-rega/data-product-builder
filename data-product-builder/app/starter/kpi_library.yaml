@@ -1,0 +1,126 @@
+# The KPI library (see the app's KPI library screen). Changed through pull requests. Every source is a silver model in
+# dbt_gea/models/silver; every column is one of its columns.
+- name: trir
+  title: Total Recordable Incident Rate (TRIR)
+  definition: Recordable injuries (medical treatment or lost time) per 200,000 hours worked, by division and month.
+  shape: ratio
+  grain:
+    columns: [division]
+    time_grain: month
+  numerator:
+    name: recordable_incidents
+    source: slv_gea_incidents
+    aggregate: count
+    column: incident_id
+    filters:
+    - {column: is_recordable, op: '=', value: true}
+    time_column: incident_date
+  denominator:
+    name: hours_worked
+    source: slv_gea_working_hours
+    aggregate: sum
+    column: hours_worked
+    time_column: work_month
+  constant: 200000
+  output: trir
+  round: 2
+  owner: GEA safety team
+- name: ltifr
+  title: Lost Time Injury Frequency Rate (LTIFR)
+  definition: Lost-time injuries per 1,000,000 hours worked, by division and month.
+  shape: ratio
+  grain:
+    columns: [division]
+    time_grain: month
+  numerator:
+    name: lost_time_injuries
+    source: slv_gea_incidents
+    aggregate: count
+    column: incident_id
+    filters:
+    - {column: is_lost_time, op: '=', value: true}
+    time_column: incident_date
+  denominator:
+    name: hours_worked
+    source: slv_gea_working_hours
+    aggregate: sum
+    column: hours_worked
+    time_column: work_month
+  constant: 1000000
+  output: ltifr
+  round: 2
+  owner: GEA safety team
+- name: near_misses
+  title: Near misses
+  definition: Near misses reported, by division and month.
+  shape: aggregate
+  grain:
+    columns: [division]
+    time_grain: month
+  measures:
+  - name: near_misses
+    source: slv_gea_incidents
+    aggregate: count
+    column: incident_id
+    filters:
+    - {column: is_near_miss, op: '=', value: true}
+    time_column: incident_date
+  owner: GEA safety team
+- name: near_miss_ratio
+  title: Near-miss ratio
+  definition: Near misses reported for each recordable injury, by division and month; empty when there were no
+    recordable injuries.
+  shape: ratio
+  grain:
+    columns: [division]
+    time_grain: month
+  numerator:
+    name: near_misses
+    source: slv_gea_incidents
+    aggregate: count
+    column: incident_id
+    filters:
+    - {column: is_near_miss, op: '=', value: true}
+    time_column: incident_date
+  denominator:
+    name: recordable_incidents
+    source: slv_gea_incidents
+    aggregate: count
+    column: incident_id
+    filters:
+    - {column: is_recordable, op: '=', value: true}
+    time_column: incident_date
+  constant: 1
+  output: near_miss_ratio
+  round: 2
+  owner: GEA safety team
+- name: lost_days
+  title: Lost days
+  definition: Working days lost to injuries, by division and month.
+  shape: aggregate
+  grain:
+    columns: [division]
+    time_grain: month
+  measures:
+  - name: lost_days
+    source: slv_gea_working_hours
+    aggregate: sum
+    column: lost_days
+    time_column: work_month
+  owner: GEA safety team
+- name: open_corrective_actions
+  title: Open corrective actions
+  definition: Corrective and preventive actions not yet closed, by responsible plant and the month they were raised.
+  shape: aggregate
+  grain:
+    columns: [plant_id]
+    time_grain: month
+  measures:
+  - name: open_actions
+    source: slv_gea_measures
+    aggregate: count
+    column: measure_id
+    filters:
+    - {column: is_closed, op: '=', value: false}
+    time_column: created_date
+  owner: GEA safety team

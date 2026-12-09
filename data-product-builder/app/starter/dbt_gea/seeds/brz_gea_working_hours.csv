@@ -1,0 +1,576 @@
+org_level_1_name,org_level_2_name,level,organisational_unit_id,organisational_unit_name,time_of_accident,amount_employee,amount_wh_own_staff,amount_wh_temporary_worker,amount_wh_external_person,event_count,loss_day_count
+GEA Group (sample),Separation & Flow Technologies,3,100,Oelde Plant,2025-01-01,1373.00,195778.98,22109.01,5920.38,9,44.00
+GEA Group (sample),Separation & Flow Technologies,3,100,Oelde Plant,2025-02-01,1366.00,199636.56,17645.61,7627.01,6,20.00
+GEA Group (sample),Separation & Flow Technologies,3,100,Oelde Plant,2025-03-01,1361.00,188845.63,11946.65,14512.62,11,18.00
+GEA Group (sample),Separation & Flow Technologies,3,100,Oelde Plant,2025-04-01,1436.00,201993.12,13844.32,14906.83,5,18.00
+GEA Group (sample),Separation & Flow Technologies,3,100,Oelde Plant,2025-05-01,1431.00,201572.52,20984.98,11792.24,9,3.00
+GEA Group (sample),Separation & Flow Technologies,3,100,Oelde Plant,2025-06-01,1430.00,203278.26,9584.36,12103.87,5,12.00
+GEA Group (sample),Separation & Flow Technologies,3,100,Oelde Plant,2025-07-01,1361.00,191568.42,22082.31,16047.49,4,21.00
+GEA Group (sample),Separation & Flow Technologies,3,100,Oelde Plant,2025-08-01,1405.00,199916.03,18974.15,13880.55,8,0.00
+GEA Group (sample),Separation & Flow Technologies,3,100,Oelde Plant,2025-09-01,1404.00,211609.80,14219.23,8502.54,10,40.00
+GEA Group (sample),Separation & Flow Technologies,3,100,Oelde Plant,2025-10-01,1439.00,202075.12,11420.26,6990.65,5,0.00
+GEA Group (sample),Separation & Flow Technologies,3,100,Oelde Plant,2025-11-01,1435.00,200212.87,23522.06,8360.49,14,0.00
+GEA Group (sample),Separation & Flow Technologies,3,100,Oelde Plant,2025-12-01,1423.00,200566.53,20585.25,11376.01,9,34.00
+GEA Group (sample),Separation & Flow Technologies,3,100,Oelde Plant,2026-01-01,1386.00,207644.48,9103.84,16050.52,13,50.00
+GEA Group (sample),Separation & Flow Technologies,3,100,Oelde Plant,2026-02-01,1376.00,199746.66,8341.19,12718.43,7,0.00
+GEA Group (sample),Separation & Flow Technologies,3,100,Oelde Plant,2026-03-01,1418.00,205495.37,13837.52,16574.73,13,14.00
+GEA Group (sample),Separation & Flow Technologies,3,100,Oelde Plant,2026-04-01,1417.00,199217.38,22686.88,14480.52,7,0.00
+GEA Group (sample),Separation & Flow Technologies,3,100,Oelde Plant,2026-05-01,1390.00,199705.03,12903.17,16939.23,8,62.00
+GEA Group (sample),Separation & Flow Technologies,3,100,Oelde Plant,2026-06-01,1390.00,200095.52,17556.81,7750.56,10,53.00
+GEA Group (sample),Separation & Flow Technologies,3,100,Oelde Plant,2026-07-01,1384.00,196077.42,17552.04,6746.50,12,23.00
+GEA Group (sample),Separation & Flow Technologies,3,100,Oelde Plant,2026-08-01,1413.00,201000.24,23533.27,14576.28,6,13.00
+GEA Group (sample),Separation & Flow Technologies,3,100,Oelde Plant,2026-09-01,1407.00,201587.59,15599.59,11382.33,7,0.00
+GEA Group (sample),Separation & Flow Technologies,3,100,Oelde Plant,2026-10-01,1376.00,190427.72,13790.27,14701.89,5,0.00
+GEA Group (sample),Separation & Flow Technologies,3,100,Oelde Plant,2026-11-01,1390.00,206278.55,18300.59,12841.21,11,48.00
+GEA Group (sample),Separation & Flow Technologies,3,101,Kolding Plant,2025-01-01,527.00,79798.31,3367.23,6284.32,1,0.00
+GEA Group (sample),Separation & Flow Technologies,3,101,Kolding Plant,2025-02-01,529.00,74187.66,8738.28,5068.52,3,8.00
+GEA Group (sample),Separation & Flow Technologies,3,101,Kolding Plant,2025-03-01,529.00,75701.53,5354.23,4013.64,1,0.00
+GEA Group (sample),Separation & Flow Technologies,3,101,Kolding Plant,2025-04-01,531.00,77614.37,6273.44,6569.57,1,21.00
+GEA Group (sample),Separation & Flow Technologies,3,101,Kolding Plant,2025-05-01,512.00,74165.80,3910.41,5279.80,2,16.00
+GEA Group (sample),Separation & Flow Technologies,3,101,Kolding Plant,2025-06-01,520.00,77935.37,6672.06,3714.15,3,50.00
+GEA Group (sample),Separation & Flow Technologies,3,101,Kolding Plant,2025-07-01,508.00,73595.76,5030.25,3616.63,0,0.00
+GEA Group (sample),Separation & Flow Technologies,3,101,Kolding Plant,2025-08-01,518.00,76614.34,7482.94,6331.43,4,0.00
+GEA Group (sample),Separation & Flow Technologies,3,101,Kolding Plant,2025-09-01,517.00,71360.08,3176.07,2829.41,2,1.00
+GEA Group (sample),Separation & Flow Technologies,3,101,Kolding Plant,2025-10-01,524.00,73188.28,6986.28,5526.19,1,0.00
+GEA Group (sample),Separation & Flow Technologies,3,101,Kolding Plant,2025-11-01,508.00,70886.56,3029.40,2616.24,3,52.00
+GEA Group (sample),Separation & Flow Technologies,3,101,Kolding Plant,2025-12-01,508.00,74137.36,6042.25,5018.35,4,17.00
+GEA Group (sample),Separation & Flow Technologies,3,101,Kolding Plant,2026-01-01,524.00,75434.93,7050.20,3010.76,4,14.00
+GEA Group (sample),Separation & Flow Technologies,3,101,Kolding Plant,2026-02-01,516.00,71546.10,5989.35,2915.79,2,0.00
+GEA Group (sample),Separation & Flow Technologies,3,101,Kolding Plant,2026-03-01,531.00,73338.32,3738.95,4050.06,3,23.00
+GEA Group (sample),Separation & Flow Technologies,3,101,Kolding Plant,2026-04-01,517.00,73807.94,6797.76,2304.33,4,0.00
+GEA Group (sample),Separation & Flow Technologies,3,101,Kolding Plant,2026-05-01,514.00,77766.08,5569.36,5770.01,2,0.00
+GEA Group (sample),Separation & Flow Technologies,3,101,Kolding Plant,2026-06-01,513.00,72347.61,6945.87,4037.85,2,0.00
+GEA Group (sample),Separation & Flow Technologies,3,101,Kolding Plant,2026-07-01,523.00,76486.88,5506.41,3928.46,3,0.00
+GEA Group (sample),Separation & Flow Technologies,3,101,Kolding Plant,2026-08-01,528.00,78618.84,5978.65,5571.20,3,29.00
+GEA Group (sample),Separation & Flow Technologies,3,101,Kolding Plant,2026-09-01,524.00,73392.74,6650.04,3299.56,1,17.00
+GEA Group (sample),Separation & Flow Technologies,3,101,Kolding Plant,2026-10-01,508.00,74457.56,8921.67,3098.08,2,38.00
+GEA Group (sample),Separation & Flow Technologies,3,101,Kolding Plant,2026-11-01,519.00,74292.72,8523.29,2647.28,3,16.00
+GEA Group (sample),Separation & Flow Technologies,3,102,Tilburg Plant,2025-01-01,371.00,53849.89,6022.97,3292.53,2,0.00
+GEA Group (sample),Separation & Flow Technologies,3,102,Tilburg Plant,2025-02-01,374.00,53388.58,4924.28,3258.36,2,0.00
+GEA Group (sample),Separation & Flow Technologies,3,102,Tilburg Plant,2025-03-01,373.00,53182.13,4534.84,2098.03,1,0.00
+GEA Group (sample),Separation & Flow Technologies,3,102,Tilburg Plant,2025-04-01,374.00,56356.28,6652.02,4319.51,1,21.00
+GEA Group (sample),Separation & Flow Technologies,3,102,Tilburg Plant,2025-05-01,385.00,58124.40,3357.55,2436.59,3,6.00
+GEA Group (sample),Separation & Flow Technologies,3,102,Tilburg Plant,2025-06-01,382.00,52784.90,4608.37,4211.79,0,0.00
+GEA Group (sample),Separation & Flow Technologies,3,102,Tilburg Plant,2025-07-01,375.00,53253.35,3216.61,3017.53,5,16.00
+GEA Group (sample),Separation & Flow Technologies,3,102,Tilburg Plant,2025-08-01,372.00,52136.25,4561.12,4395.71,2,8.00
+GEA Group (sample),Separation & Flow Technologies,3,102,Tilburg Plant,2025-09-01,370.00,51399.96,4518.96,3772.05,2,0.00
+GEA Group (sample),Separation & Flow Technologies,3,102,Tilburg Plant,2025-10-01,380.00,54748.89,5301.92,1950.49,1,0.00
+GEA Group (sample),Separation & Flow Technologies,3,102,Tilburg Plant,2025-11-01,381.00,53034.48,2703.01,1883.77,4,54.00
+GEA Group (sample),Separation & Flow Technologies,3,102,Tilburg Plant,2025-12-01,379.00,56743.46,5432.05,3027.58,2,18.00
+GEA Group (sample),Separation & Flow Technologies,3,102,Tilburg Plant,2026-01-01,382.00,54674.94,5707.82,1725.06,1,0.00
+GEA Group (sample),Separation & Flow Technologies,3,102,Tilburg Plant,2026-02-01,386.00,54855.83,6068.54,2804.01,1,0.00
+GEA Group (sample),Separation & Flow Technologies,3,102,Tilburg Plant,2026-03-01,371.00,56051.41,3742.04,4008.26,1,0.00
+GEA Group (sample),Separation & Flow Technologies,3,102,Tilburg Plant,2026-04-01,386.00,55108.66,4892.33,4318.18,3,0.00
+GEA Group (sample),Separation & Flow Technologies,3,102,Tilburg Plant,2026-05-01,374.00,53822.79,5206.09,4527.46,5,0.00
+GEA Group (sample),Separation & Flow Technologies,3,102,Tilburg Plant,2026-06-01,387.00,58295.40,3872.63,5173.55,2,18.00
+GEA Group (sample),Separation & Flow Technologies,3,102,Tilburg Plant,2026-07-01,388.00,57669.64,3430.66,3627.73,1,0.00
+GEA Group (sample),Separation & Flow Technologies,3,102,Tilburg Plant,2026-08-01,381.00,55184.55,6107.89,1859.21,0,0.00
+GEA Group (sample),Separation & Flow Technologies,3,102,Tilburg Plant,2026-09-01,389.00,55814.28,6658.68,4188.68,4,0.00
+GEA Group (sample),Separation & Flow Technologies,3,102,Tilburg Plant,2026-10-01,383.00,57504.12,2435.84,4655.61,1,0.00
+GEA Group (sample),Separation & Flow Technologies,3,102,Tilburg Plant,2026-11-01,370.00,54761.53,4468.18,4459.75,2,0.00
+GEA Group (sample),Separation & Flow Technologies,3,103,Pune Plant,2025-01-01,631.00,95073.31,7351.64,7421.98,2,0.00
+GEA Group (sample),Separation & Flow Technologies,3,103,Pune Plant,2025-02-01,647.00,94517.49,8298.60,3900.34,4,27.00
+GEA Group (sample),Separation & Flow Technologies,3,103,Pune Plant,2025-03-01,635.00,90500.64,3944.84,4088.78,1,0.00
+GEA Group (sample),Separation & Flow Technologies,3,103,Pune Plant,2025-04-01,621.00,87162.21,9797.20,4331.57,0,0.00
+GEA Group (sample),Separation & Flow Technologies,3,103,Pune Plant,2025-05-01,626.00,92819.42,10804.49,4732.13,3,38.00
+GEA Group (sample),Separation & Flow Technologies,3,103,Pune Plant,2025-06-01,627.00,93799.47,7127.51,3800.72,3,2.00
+GEA Group (sample),Separation & Flow Technologies,3,103,Pune Plant,2025-07-01,626.00,94765.20,4808.29,7339.54,2,0.00
+GEA Group (sample),Separation & Flow Technologies,3,103,Pune Plant,2025-08-01,639.00,92527.95,8054.13,4482.50,5,9.00
+GEA Group (sample),Separation & Flow Technologies,3,103,Pune Plant,2025-09-01,627.00,89968.75,3892.08,5092.40,3,0.00
+GEA Group (sample),Separation & Flow Technologies,3,103,Pune Plant,2025-10-01,629.00,90742.91,9418.45,5175.58,5,8.00
+GEA Group (sample),Separation & Flow Technologies,3,103,Pune Plant,2025-11-01,644.00,92272.43,7276.21,7617.31,0,0.00
+GEA Group (sample),Separation & Flow Technologies,3,103,Pune Plant,2025-12-01,632.00,94966.40,5814.06,3941.20,1,0.00
+GEA Group (sample),Separation & Flow Technologies,3,103,Pune Plant,2026-01-01,625.00,91734.03,6204.10,7519.77,1,0.00
+GEA Group (sample),Separation & Flow Technologies,3,103,Pune Plant,2026-02-01,637.00,94632.24,11105.28,2841.22,2,0.00
+GEA Group (sample),Separation & Flow Technologies,3,103,Pune Plant,2026-03-01,659.00,100129.33,5299.74,4478.32,4,0.00
+GEA Group (sample),Separation & Flow Technologies,3,103,Pune Plant,2026-04-01,645.00,91948.41,4079.80,2791.41,2,0.00
+GEA Group (sample),Separation & Flow Technologies,3,103,Pune Plant,2026-05-01,626.00,93426.07,8149.48,4418.42,6,14.00
+GEA Group (sample),Separation & Flow Technologies,3,103,Pune Plant,2026-06-01,623.00,87436.51,4694.78,4505.39,2,0.00
+GEA Group (sample),Separation & Flow Technologies,3,103,Pune Plant,2026-07-01,632.00,88296.50,9658.10,4148.32,3,0.00
+GEA Group (sample),Separation & Flow Technologies,3,103,Pune Plant,2026-08-01,658.00,91853.09,9678.15,6895.62,0,0.00
+GEA Group (sample),Separation & Flow Technologies,3,103,Pune Plant,2026-09-01,642.00,93114.09,8541.92,6908.25,2,16.00
+GEA Group (sample),Separation & Flow Technologies,3,103,Pune Plant,2026-10-01,627.00,86724.28,9523.96,5300.76,4,0.00
+GEA Group (sample),Separation & Flow Technologies,3,103,Pune Plant,2026-11-01,645.00,97595.16,10695.18,7386.51,5,7.00
+GEA Group (sample),Separation & Flow Technologies,3,104,Naperville Plant,2025-01-01,302.00,43866.54,2727.16,3278.47,2,0.00
+GEA Group (sample),Separation & Flow Technologies,3,104,Naperville Plant,2025-02-01,292.00,43152.12,4417.88,3443.13,2,0.00
+GEA Group (sample),Separation & Flow Technologies,3,104,Naperville Plant,2025-03-01,294.00,42283.16,2550.10,2542.86,1,0.00
+GEA Group (sample),Separation & Flow Technologies,3,104,Naperville Plant,2025-04-01,308.00,45542.34,4515.78,3148.51,2,2.00
+GEA Group (sample),Separation & Flow Technologies,3,104,Naperville Plant,2025-05-01,296.00,42357.05,2501.33,3220.61,4,0.00
+GEA Group (sample),Separation & Flow Technologies,3,104,Naperville Plant,2025-06-01,292.00,41201.62,1926.49,3432.33,1,0.00
+GEA Group (sample),Separation & Flow Technologies,3,104,Naperville Plant,2025-07-01,302.00,43123.18,2078.64,2829.92,3,26.00
+GEA Group (sample),Separation & Flow Technologies,3,104,Naperville Plant,2025-08-01,303.00,42396.58,4236.30,1985.56,1,0.00
+GEA Group (sample),Separation & Flow Technologies,3,104,Naperville Plant,2025-09-01,308.00,44244.03,3270.12,3011.14,3,0.00
+GEA Group (sample),Separation & Flow Technologies,3,104,Naperville Plant,2025-10-01,291.00,42100.07,2496.10,3120.98,1,0.00
+GEA Group (sample),Separation & Flow Technologies,3,104,Naperville Plant,2025-11-01,306.00,43479.71,3842.16,2510.77,3,0.00
+GEA Group (sample),Separation & Flow Technologies,3,104,Naperville Plant,2025-12-01,297.00,42798.40,1880.48,2238.43,2,0.00
+GEA Group (sample),Separation & Flow Technologies,3,104,Naperville Plant,2026-01-01,307.00,46109.61,4241.76,2950.01,2,25.00
+GEA Group (sample),Separation & Flow Technologies,3,104,Naperville Plant,2026-02-01,292.00,44264.59,3061.70,1541.59,2,0.00
+GEA Group (sample),Separation & Flow Technologies,3,104,Naperville Plant,2026-03-01,299.00,42373.55,2750.39,2930.63,4,8.00
+GEA Group (sample),Separation & Flow Technologies,3,104,Naperville Plant,2026-04-01,308.00,42820.72,2030.45,2502.50,4,0.00
+GEA Group (sample),Separation & Flow Technologies,3,104,Naperville Plant,2026-05-01,291.00,40519.18,4492.57,1239.33,3,0.00
+GEA Group (sample),Separation & Flow Technologies,3,104,Naperville Plant,2026-06-01,292.00,42111.90,3379.07,2820.58,2,29.00
+GEA Group (sample),Separation & Flow Technologies,3,104,Naperville Plant,2026-07-01,298.00,42356.99,3232.12,1926.04,2,0.00
+GEA Group (sample),Separation & Flow Technologies,3,104,Naperville Plant,2026-08-01,298.00,41762.69,2844.71,2108.25,2,0.00
+GEA Group (sample),Separation & Flow Technologies,3,104,Naperville Plant,2026-09-01,298.00,42132.46,4325.61,2775.56,1,0.00
+GEA Group (sample),Separation & Flow Technologies,3,104,Naperville Plant,2026-10-01,294.00,42259.10,4792.08,3432.00,1,0.00
+GEA Group (sample),Separation & Flow Technologies,3,104,Naperville Plant,2026-11-01,294.00,41534.52,2367.59,2279.89,4,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,110,Düsseldorf Plant,2025-01-01,883.00,133172.99,10493.95,4810.84,2,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,110,Düsseldorf Plant,2025-02-01,907.00,132611.58,10183.78,4119.99,5,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,110,Düsseldorf Plant,2025-03-01,885.00,130549.90,9918.89,5544.44,2,21.00
+GEA Group (sample),Liquid & Powder Technologies,3,110,Düsseldorf Plant,2025-04-01,888.00,134213.14,5424.78,11337.04,4,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,110,Düsseldorf Plant,2025-05-01,882.00,128786.19,5567.18,4207.43,6,26.00
+GEA Group (sample),Liquid & Powder Technologies,3,110,Düsseldorf Plant,2025-06-01,873.00,125823.38,14543.73,6584.46,4,4.00
+GEA Group (sample),Liquid & Powder Technologies,3,110,Düsseldorf Plant,2025-07-01,914.00,130974.78,14547.85,11631.33,7,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,110,Düsseldorf Plant,2025-08-01,906.00,136207.31,8201.70,4349.64,3,28.00
+GEA Group (sample),Liquid & Powder Technologies,3,110,Düsseldorf Plant,2025-09-01,889.00,127497.19,8939.95,5259.52,4,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,110,Düsseldorf Plant,2025-10-01,908.00,128370.23,11673.13,4299.33,10,35.00
+GEA Group (sample),Liquid & Powder Technologies,3,110,Düsseldorf Plant,2025-11-01,883.00,124456.54,14049.03,8699.76,2,24.00
+GEA Group (sample),Liquid & Powder Technologies,3,110,Düsseldorf Plant,2025-12-01,925.00,130419.50,9089.64,7224.63,4,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,110,Düsseldorf Plant,2026-01-01,917.00,136048.41,12043.74,10457.03,0,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,110,Düsseldorf Plant,2026-02-01,901.00,124443.22,5780.09,4740.21,5,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,110,Düsseldorf Plant,2026-03-01,904.00,126105.65,6705.09,6976.80,7,9.00
+GEA Group (sample),Liquid & Powder Technologies,3,110,Düsseldorf Plant,2026-04-01,875.00,124637.63,13421.95,10234.34,8,26.00
+GEA Group (sample),Liquid & Powder Technologies,3,110,Düsseldorf Plant,2026-05-01,892.00,125559.86,5624.02,6051.86,5,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,110,Düsseldorf Plant,2026-06-01,926.00,136998.70,10125.01,4859.66,7,26.00
+GEA Group (sample),Liquid & Powder Technologies,3,110,Düsseldorf Plant,2026-07-01,887.00,129176.69,11882.80,5650.77,10,66.00
+GEA Group (sample),Liquid & Powder Technologies,3,110,Düsseldorf Plant,2026-08-01,885.00,124314.52,6817.13,8602.29,1,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,110,Düsseldorf Plant,2026-09-01,896.00,130686.89,5972.38,11579.91,3,3.00
+GEA Group (sample),Liquid & Powder Technologies,3,110,Düsseldorf Plant,2026-10-01,899.00,130966.97,6664.30,4430.86,3,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,110,Düsseldorf Plant,2026-11-01,922.00,132894.19,14709.40,5025.21,5,18.00
+GEA Group (sample),Liquid & Powder Technologies,3,111,Skanderborg Plant,2025-01-01,460.00,66450.12,4205.67,4297.20,2,23.00
+GEA Group (sample),Liquid & Powder Technologies,3,111,Skanderborg Plant,2025-02-01,442.00,65580.55,5382.32,2624.93,2,27.00
+GEA Group (sample),Liquid & Powder Technologies,3,111,Skanderborg Plant,2025-03-01,460.00,69501.19,6532.64,4680.45,3,60.00
+GEA Group (sample),Liquid & Powder Technologies,3,111,Skanderborg Plant,2025-04-01,444.00,63178.44,5346.93,4762.05,3,30.00
+GEA Group (sample),Liquid & Powder Technologies,3,111,Skanderborg Plant,2025-05-01,446.00,63993.16,6740.85,4651.94,2,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,111,Skanderborg Plant,2025-06-01,456.00,63914.81,7362.00,3984.90,4,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,111,Skanderborg Plant,2025-07-01,443.00,63629.34,4820.31,3011.74,1,18.00
+GEA Group (sample),Liquid & Powder Technologies,3,111,Skanderborg Plant,2025-08-01,457.00,66492.17,6173.26,4383.29,1,29.00
+GEA Group (sample),Liquid & Powder Technologies,3,111,Skanderborg Plant,2025-09-01,462.00,69021.40,5517.04,2713.28,3,21.00
+GEA Group (sample),Liquid & Powder Technologies,3,111,Skanderborg Plant,2025-10-01,441.00,65861.80,5984.15,4975.14,1,10.00
+GEA Group (sample),Liquid & Powder Technologies,3,111,Skanderborg Plant,2025-11-01,453.00,65978.72,4885.48,5208.54,2,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,111,Skanderborg Plant,2025-12-01,438.00,63844.15,5405.07,3014.71,2,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,111,Skanderborg Plant,2026-01-01,444.00,65430.74,6817.95,2402.29,4,7.00
+GEA Group (sample),Liquid & Powder Technologies,3,111,Skanderborg Plant,2026-02-01,438.00,65227.86,4712.05,2126.41,1,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,111,Skanderborg Plant,2026-03-01,455.00,63652.57,7314.81,4426.81,2,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,111,Skanderborg Plant,2026-04-01,440.00,64406.33,4566.75,5694.05,5,9.00
+GEA Group (sample),Liquid & Powder Technologies,3,111,Skanderborg Plant,2026-05-01,443.00,63245.10,6790.74,2416.88,3,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,111,Skanderborg Plant,2026-06-01,457.00,67528.05,2974.29,5047.65,1,6.00
+GEA Group (sample),Liquid & Powder Technologies,3,111,Skanderborg Plant,2026-07-01,456.00,67566.44,5688.97,5255.18,1,29.00
+GEA Group (sample),Liquid & Powder Technologies,3,111,Skanderborg Plant,2026-08-01,453.00,63739.42,5605.08,3071.26,0,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,111,Skanderborg Plant,2026-09-01,445.00,61511.62,4067.32,4185.80,6,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,111,Skanderborg Plant,2026-10-01,463.00,68017.98,3849.39,5481.07,1,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,111,Skanderborg Plant,2026-11-01,455.00,64369.11,5668.88,2567.76,3,5.00
+GEA Group (sample),Liquid & Powder Technologies,3,112,Bologna Plant,2025-01-01,413.00,60368.43,4228.33,4662.18,5,21.00
+GEA Group (sample),Liquid & Powder Technologies,3,112,Bologna Plant,2025-02-01,400.00,57541.40,3540.80,1770.51,1,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,112,Bologna Plant,2025-03-01,401.00,56344.98,5012.92,3704.00,2,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,112,Bologna Plant,2025-04-01,409.00,62088.14,3985.38,3969.16,2,14.00
+GEA Group (sample),Liquid & Powder Technologies,3,112,Bologna Plant,2025-05-01,418.00,57694.44,6242.44,4466.91,3,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,112,Bologna Plant,2025-06-01,421.00,62055.63,6376.94,2358.42,3,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,112,Bologna Plant,2025-07-01,417.00,61731.95,3861.53,4738.67,3,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,112,Bologna Plant,2025-08-01,401.00,56313.55,3824.86,2653.82,0,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,112,Bologna Plant,2025-09-01,411.00,60016.43,3397.72,2877.58,3,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,112,Bologna Plant,2025-10-01,416.00,57938.05,3081.15,2330.35,1,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,112,Bologna Plant,2025-11-01,398.00,57616.04,5821.45,4147.80,1,2.00
+GEA Group (sample),Liquid & Powder Technologies,3,112,Bologna Plant,2025-12-01,406.00,58561.86,4179.59,3475.41,1,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,112,Bologna Plant,2026-01-01,412.00,59776.18,5804.30,4762.64,2,26.00
+GEA Group (sample),Liquid & Powder Technologies,3,112,Bologna Plant,2026-02-01,419.00,60312.60,4072.14,2054.94,5,11.00
+GEA Group (sample),Liquid & Powder Technologies,3,112,Bologna Plant,2026-03-01,414.00,61438.88,5821.44,2760.27,2,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,112,Bologna Plant,2026-04-01,399.00,56261.17,4833.50,2585.45,1,12.00
+GEA Group (sample),Liquid & Powder Technologies,3,112,Bologna Plant,2026-05-01,412.00,58088.37,5198.63,2543.20,2,33.00
+GEA Group (sample),Liquid & Powder Technologies,3,112,Bologna Plant,2026-06-01,413.00,57893.01,6298.84,2082.22,2,16.00
+GEA Group (sample),Liquid & Powder Technologies,3,112,Bologna Plant,2026-07-01,411.00,57176.47,6573.46,3333.72,2,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,112,Bologna Plant,2026-08-01,421.00,58262.02,4969.77,4635.41,2,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,112,Bologna Plant,2026-09-01,406.00,56950.85,3426.80,2799.58,1,29.00
+GEA Group (sample),Liquid & Powder Technologies,3,112,Bologna Plant,2026-10-01,398.00,55543.33,5698.47,4620.72,1,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,112,Bologna Plant,2026-11-01,404.00,60924.58,6988.24,5412.76,3,17.00
+GEA Group (sample),Liquid & Powder Technologies,3,113,Jiangyin Plant,2025-01-01,747.00,108455.82,12383.72,7816.87,2,20.00
+GEA Group (sample),Liquid & Powder Technologies,3,113,Jiangyin Plant,2025-02-01,777.00,109815.74,7177.64,4879.86,1,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,113,Jiangyin Plant,2025-03-01,780.00,115684.22,4956.32,3711.81,4,21.00
+GEA Group (sample),Liquid & Powder Technologies,3,113,Jiangyin Plant,2025-04-01,748.00,113232.49,6824.21,3819.63,5,22.00
+GEA Group (sample),Liquid & Powder Technologies,3,113,Jiangyin Plant,2025-05-01,755.00,105142.38,5822.77,6800.95,3,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,113,Jiangyin Plant,2025-06-01,755.00,106764.10,5072.58,6727.10,7,54.00
+GEA Group (sample),Liquid & Powder Technologies,3,113,Jiangyin Plant,2025-07-01,760.00,111327.50,12441.72,6204.47,3,1.00
+GEA Group (sample),Liquid & Powder Technologies,3,113,Jiangyin Plant,2025-08-01,762.00,107316.42,9582.81,4571.50,2,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,113,Jiangyin Plant,2025-09-01,753.00,113063.52,4843.07,5280.06,1,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,113,Jiangyin Plant,2025-10-01,757.00,110439.54,4826.78,5560.61,2,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,113,Jiangyin Plant,2025-11-01,780.00,116373.25,13239.09,8023.58,3,11.00
+GEA Group (sample),Liquid & Powder Technologies,3,113,Jiangyin Plant,2025-12-01,757.00,114215.31,7623.48,8206.68,6,33.00
+GEA Group (sample),Liquid & Powder Technologies,3,113,Jiangyin Plant,2026-01-01,744.00,112654.15,11036.50,9721.88,3,17.00
+GEA Group (sample),Liquid & Powder Technologies,3,113,Jiangyin Plant,2026-02-01,749.00,107647.23,11926.76,7645.96,6,18.00
+GEA Group (sample),Liquid & Powder Technologies,3,113,Jiangyin Plant,2026-03-01,745.00,106685.63,10601.86,8641.98,5,17.00
+GEA Group (sample),Liquid & Powder Technologies,3,113,Jiangyin Plant,2026-04-01,761.00,107885.31,12727.35,4293.63,2,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,113,Jiangyin Plant,2026-05-01,751.00,113577.12,9081.16,4973.08,8,20.00
+GEA Group (sample),Liquid & Powder Technologies,3,113,Jiangyin Plant,2026-06-01,751.00,105974.39,5895.11,8095.08,5,33.00
+GEA Group (sample),Liquid & Powder Technologies,3,113,Jiangyin Plant,2026-07-01,749.00,105622.75,10066.16,8056.52,3,42.00
+GEA Group (sample),Liquid & Powder Technologies,3,113,Jiangyin Plant,2026-08-01,772.00,108626.35,10686.30,5160.98,4,52.00
+GEA Group (sample),Liquid & Powder Technologies,3,113,Jiangyin Plant,2026-09-01,741.00,108488.85,12264.65,6877.26,4,53.00
+GEA Group (sample),Liquid & Powder Technologies,3,113,Jiangyin Plant,2026-10-01,757.00,111198.00,6232.53,6487.34,3,21.00
+GEA Group (sample),Liquid & Powder Technologies,3,113,Jiangyin Plant,2026-11-01,774.00,107586.76,5782.91,7122.53,2,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,114,Galesburg Plant,2025-01-01,274.00,37862.73,4448.84,2276.94,1,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,114,Galesburg Plant,2025-02-01,278.00,39877.03,1885.93,3434.45,0,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,114,Galesburg Plant,2025-03-01,277.00,41111.13,2847.83,3497.89,0,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,114,Galesburg Plant,2025-04-01,279.00,41410.09,4630.59,1741.23,3,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,114,Galesburg Plant,2025-05-01,285.00,40778.61,2352.63,3080.48,0,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,114,Galesburg Plant,2025-06-01,282.00,39436.20,3935.93,1297.75,0,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,114,Galesburg Plant,2025-07-01,287.00,42059.78,4549.69,3555.63,2,13.00
+GEA Group (sample),Liquid & Powder Technologies,3,114,Galesburg Plant,2025-08-01,272.00,39412.99,2339.98,3492.14,3,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,114,Galesburg Plant,2025-09-01,281.00,41367.00,1832.86,2394.06,0,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,114,Galesburg Plant,2025-10-01,287.00,42983.98,2760.09,2888.90,4,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,114,Galesburg Plant,2025-11-01,278.00,41936.21,2585.63,1760.70,0,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,114,Galesburg Plant,2025-12-01,287.00,40674.87,4600.90,2148.88,3,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,114,Galesburg Plant,2026-01-01,273.00,40483.87,4635.43,3219.86,1,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,114,Galesburg Plant,2026-02-01,279.00,40325.30,3078.00,1726.87,2,23.00
+GEA Group (sample),Liquid & Powder Technologies,3,114,Galesburg Plant,2026-03-01,277.00,38300.32,3545.42,1498.62,1,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,114,Galesburg Plant,2026-04-01,272.00,39971.28,1721.63,1395.11,3,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,114,Galesburg Plant,2026-05-01,285.00,41201.74,4432.13,3672.95,0,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,114,Galesburg Plant,2026-06-01,280.00,39437.26,3047.90,2243.39,1,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,114,Galesburg Plant,2026-07-01,286.00,41334.81,2947.13,1641.67,2,11.00
+GEA Group (sample),Liquid & Powder Technologies,3,114,Galesburg Plant,2026-08-01,286.00,43127.15,3336.47,3723.35,1,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,114,Galesburg Plant,2026-09-01,283.00,41539.32,2547.76,1923.45,1,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,114,Galesburg Plant,2026-10-01,276.00,38864.00,3477.37,2769.64,0,0.00
+GEA Group (sample),Liquid & Powder Technologies,3,114,Galesburg Plant,2026-11-01,276.00,38161.20,2471.31,2555.01,1,12.00
+GEA Group (sample),Food & Healthcare Technologies,3,120,Ahaus Plant,2025-01-01,628.00,94901.22,4989.65,7948.14,2,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,120,Ahaus Plant,2025-02-01,596.00,89454.01,9077.29,4270.05,4,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,120,Ahaus Plant,2025-03-01,597.00,86903.37,4245.88,7214.92,2,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,120,Ahaus Plant,2025-04-01,593.00,83634.49,8857.74,2995.28,0,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,120,Ahaus Plant,2025-05-01,593.00,88749.19,9319.35,6068.42,1,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,120,Ahaus Plant,2025-06-01,609.00,91464.28,10779.35,3494.02,4,25.00
+GEA Group (sample),Food & Healthcare Technologies,3,120,Ahaus Plant,2025-07-01,604.00,90357.22,8624.15,2747.69,3,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,120,Ahaus Plant,2025-08-01,602.00,85656.85,7347.23,4970.28,1,2.00
+GEA Group (sample),Food & Healthcare Technologies,3,120,Ahaus Plant,2025-09-01,603.00,83536.32,5040.39,6900.92,4,13.00
+GEA Group (sample),Food & Healthcare Technologies,3,120,Ahaus Plant,2025-10-01,603.00,84422.25,8708.62,3659.19,1,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,120,Ahaus Plant,2025-11-01,609.00,87466.92,7406.80,4409.21,2,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,120,Ahaus Plant,2025-12-01,606.00,87617.43,4960.19,2719.84,2,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,120,Ahaus Plant,2026-01-01,620.00,86921.47,8319.01,6444.05,3,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,120,Ahaus Plant,2026-02-01,612.00,90822.40,5452.30,5232.13,2,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,120,Ahaus Plant,2026-03-01,627.00,88113.43,8545.47,3753.44,3,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,120,Ahaus Plant,2026-04-01,614.00,89506.82,9634.82,5099.39,1,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,120,Ahaus Plant,2026-05-01,620.00,87103.49,4258.94,2864.14,8,10.00
+GEA Group (sample),Food & Healthcare Technologies,3,120,Ahaus Plant,2026-06-01,596.00,87163.41,5162.28,4997.98,6,1.00
+GEA Group (sample),Food & Healthcare Technologies,3,120,Ahaus Plant,2026-07-01,609.00,87092.78,4898.94,3804.78,1,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,120,Ahaus Plant,2026-08-01,617.00,91083.35,10585.23,4961.90,1,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,120,Ahaus Plant,2026-09-01,618.00,88663.78,6443.37,7306.07,2,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,120,Ahaus Plant,2026-10-01,616.00,89795.54,6449.40,4168.28,4,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,120,Ahaus Plant,2026-11-01,614.00,91725.18,10542.64,6462.79,4,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,121,Lyon Plant,2025-01-01,329.00,49982.50,2424.37,3444.36,3,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,121,Lyon Plant,2025-02-01,321.00,46102.67,2959.66,3176.01,0,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,121,Lyon Plant,2025-03-01,327.00,48952.32,2234.10,2936.19,4,9.00
+GEA Group (sample),Food & Healthcare Technologies,3,121,Lyon Plant,2025-04-01,330.00,49307.68,3857.38,3402.75,1,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,121,Lyon Plant,2025-05-01,325.00,48402.19,4896.58,2891.30,1,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,121,Lyon Plant,2025-06-01,333.00,49769.80,5156.21,1908.93,1,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,121,Lyon Plant,2025-07-01,338.00,48645.32,4612.75,1897.96,1,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,121,Lyon Plant,2025-08-01,338.00,47536.64,1922.48,1993.30,2,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,121,Lyon Plant,2025-09-01,332.00,48710.24,4107.85,2311.25,3,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,121,Lyon Plant,2025-10-01,322.00,46141.65,2822.89,2708.58,3,10.00
+GEA Group (sample),Food & Healthcare Technologies,3,121,Lyon Plant,2025-11-01,322.00,44499.04,2840.94,3723.26,4,44.00
+GEA Group (sample),Food & Healthcare Technologies,3,121,Lyon Plant,2025-12-01,333.00,47328.81,2115.62,3568.54,2,21.00
+GEA Group (sample),Food & Healthcare Technologies,3,121,Lyon Plant,2026-01-01,325.00,46179.16,3291.11,3392.76,2,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,121,Lyon Plant,2026-02-01,334.00,47700.82,2568.31,3948.93,2,27.00
+GEA Group (sample),Food & Healthcare Technologies,3,121,Lyon Plant,2026-03-01,334.00,48275.93,5444.20,1735.18,3,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,121,Lyon Plant,2026-04-01,331.00,46136.97,4269.06,3926.92,2,25.00
+GEA Group (sample),Food & Healthcare Technologies,3,121,Lyon Plant,2026-05-01,320.00,44598.96,5195.03,3921.15,3,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,121,Lyon Plant,2026-06-01,320.00,45584.85,3891.72,2775.73,1,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,121,Lyon Plant,2026-07-01,321.00,45343.14,2337.20,1778.70,2,20.00
+GEA Group (sample),Food & Healthcare Technologies,3,121,Lyon Plant,2026-08-01,339.00,49374.69,4616.88,1943.66,1,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,121,Lyon Plant,2026-09-01,321.00,45619.48,4632.08,3417.24,0,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,121,Lyon Plant,2026-10-01,326.00,47092.61,4584.14,4105.98,1,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,121,Lyon Plant,2026-11-01,325.00,47339.63,3453.74,1752.47,5,29.00
+GEA Group (sample),Food & Healthcare Technologies,3,122,Alcobendas Plant,2025-01-01,259.00,38980.66,4496.13,2927.82,0,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,122,Alcobendas Plant,2025-02-01,266.00,38798.05,1611.14,1606.11,3,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,122,Alcobendas Plant,2025-03-01,263.00,36712.13,3257.33,2715.47,4,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,122,Alcobendas Plant,2025-04-01,261.00,39251.95,3465.71,3083.98,0,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,122,Alcobendas Plant,2025-05-01,255.00,35855.93,2456.62,1222.95,0,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,122,Alcobendas Plant,2025-06-01,256.00,35492.79,3144.23,2137.25,3,26.00
+GEA Group (sample),Food & Healthcare Technologies,3,122,Alcobendas Plant,2025-07-01,258.00,36317.40,2467.44,1559.27,4,9.00
+GEA Group (sample),Food & Healthcare Technologies,3,122,Alcobendas Plant,2025-08-01,256.00,38778.92,3745.56,3117.61,3,16.00
+GEA Group (sample),Food & Healthcare Technologies,3,122,Alcobendas Plant,2025-09-01,256.00,35988.73,1497.65,2154.67,2,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,122,Alcobendas Plant,2025-10-01,260.00,36217.39,1523.95,1524.06,4,56.00
+GEA Group (sample),Food & Healthcare Technologies,3,122,Alcobendas Plant,2025-11-01,254.00,36569.00,2134.67,1128.01,1,18.00
+GEA Group (sample),Food & Healthcare Technologies,3,122,Alcobendas Plant,2025-12-01,264.00,39634.65,1771.28,1587.96,1,1.00
+GEA Group (sample),Food & Healthcare Technologies,3,122,Alcobendas Plant,2026-01-01,263.00,39939.21,2431.66,3586.49,1,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,122,Alcobendas Plant,2026-02-01,262.00,39292.31,2269.62,1873.45,1,4.00
+GEA Group (sample),Food & Healthcare Technologies,3,122,Alcobendas Plant,2026-03-01,262.00,39288.87,3261.17,1772.33,1,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,122,Alcobendas Plant,2026-04-01,261.00,37313.05,4038.35,1254.67,0,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,122,Alcobendas Plant,2026-05-01,260.00,36263.18,1822.76,2601.14,0,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,122,Alcobendas Plant,2026-06-01,262.00,37419.44,4422.83,2610.40,1,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,122,Alcobendas Plant,2026-07-01,267.00,36984.76,3443.37,2851.97,1,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,122,Alcobendas Plant,2026-08-01,252.00,35611.90,2881.50,1485.83,0,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,122,Alcobendas Plant,2026-09-01,257.00,35684.64,3470.35,1610.30,1,27.00
+GEA Group (sample),Food & Healthcare Technologies,3,122,Alcobendas Plant,2026-10-01,266.00,39686.02,2586.99,1254.01,0,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,122,Alcobendas Plant,2026-11-01,264.00,36961.26,3578.39,2076.68,3,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,123,Bakel Plant,2025-01-01,348.00,48490.99,3025.08,3561.13,7,20.00
+GEA Group (sample),Food & Healthcare Technologies,3,123,Bakel Plant,2025-02-01,360.00,53351.15,2852.47,2252.41,2,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,123,Bakel Plant,2025-03-01,355.00,52822.23,6323.90,3744.84,2,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,123,Bakel Plant,2025-04-01,344.00,50421.91,2570.63,2057.99,2,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,123,Bakel Plant,2025-05-01,355.00,50538.85,2878.21,2567.41,2,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,123,Bakel Plant,2025-06-01,344.00,48350.67,2956.09,3869.35,3,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,123,Bakel Plant,2025-07-01,357.00,52820.54,6014.85,1774.90,2,6.00
+GEA Group (sample),Food & Healthcare Technologies,3,123,Bakel Plant,2025-08-01,345.00,51654.87,2412.31,2471.64,0,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,123,Bakel Plant,2025-09-01,357.00,49485.17,2232.64,3322.31,3,17.00
+GEA Group (sample),Food & Healthcare Technologies,3,123,Bakel Plant,2025-10-01,349.00,52343.19,5706.68,3374.44,2,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,123,Bakel Plant,2025-11-01,359.00,50370.80,3889.79,3580.71,5,28.00
+GEA Group (sample),Food & Healthcare Technologies,3,123,Bakel Plant,2025-12-01,352.00,50942.57,5285.96,2713.76,3,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,123,Bakel Plant,2026-01-01,353.00,51055.17,3468.46,3365.75,3,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,123,Bakel Plant,2026-02-01,351.00,51484.27,2113.55,3602.59,1,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,123,Bakel Plant,2026-03-01,352.00,53442.95,3367.73,4615.48,0,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,123,Bakel Plant,2026-04-01,352.00,48941.32,3118.51,2544.52,3,21.00
+GEA Group (sample),Food & Healthcare Technologies,3,123,Bakel Plant,2026-05-01,343.00,50900.05,3619.33,3858.79,0,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,123,Bakel Plant,2026-06-01,358.00,53855.23,2547.87,3107.30,0,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,123,Bakel Plant,2026-07-01,342.00,51598.75,2234.71,2486.31,2,5.00
+GEA Group (sample),Food & Healthcare Technologies,3,123,Bakel Plant,2026-08-01,351.00,52215.83,2604.28,2376.15,2,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,123,Bakel Plant,2026-09-01,341.00,47359.26,5136.51,4082.52,0,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,123,Bakel Plant,2026-10-01,355.00,49199.24,2443.58,3882.02,2,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,123,Bakel Plant,2026-11-01,346.00,50226.50,2373.26,3307.53,3,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,124,Wallau Plant,2025-01-01,233.00,34293.12,3335.14,1243.69,1,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,124,Wallau Plant,2025-02-01,235.00,34914.41,3785.03,2469.93,3,9.00
+GEA Group (sample),Food & Healthcare Technologies,3,124,Wallau Plant,2025-03-01,243.00,34879.81,4151.42,1108.24,0,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,124,Wallau Plant,2025-04-01,241.00,33295.58,3453.44,1013.61,3,28.00
+GEA Group (sample),Food & Healthcare Technologies,3,124,Wallau Plant,2025-05-01,239.00,34536.14,1746.69,2378.46,2,24.00
+GEA Group (sample),Food & Healthcare Technologies,3,124,Wallau Plant,2025-06-01,246.00,36212.22,3941.47,1411.44,1,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,124,Wallau Plant,2025-07-01,234.00,34505.62,3600.00,1154.36,0,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,124,Wallau Plant,2025-08-01,237.00,33755.29,3807.29,1483.32,1,19.00
+GEA Group (sample),Food & Healthcare Technologies,3,124,Wallau Plant,2025-09-01,236.00,34715.40,3190.08,2825.27,1,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,124,Wallau Plant,2025-10-01,236.00,33006.94,3346.79,2153.36,1,28.00
+GEA Group (sample),Food & Healthcare Technologies,3,124,Wallau Plant,2025-11-01,242.00,34866.38,2181.78,2251.02,3,26.00
+GEA Group (sample),Food & Healthcare Technologies,3,124,Wallau Plant,2025-12-01,237.00,34682.60,1946.84,2591.87,1,26.00
+GEA Group (sample),Food & Healthcare Technologies,3,124,Wallau Plant,2026-01-01,235.00,35312.45,3162.86,1414.34,0,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,124,Wallau Plant,2026-02-01,235.00,32510.35,3587.39,2199.89,2,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,124,Wallau Plant,2026-03-01,246.00,36012.09,2291.04,1624.57,1,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,124,Wallau Plant,2026-04-01,244.00,36804.34,3899.54,2265.60,2,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,124,Wallau Plant,2026-05-01,238.00,34774.09,1550.44,2680.99,0,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,124,Wallau Plant,2026-06-01,234.00,35489.53,2465.92,1477.87,1,15.00
+GEA Group (sample),Food & Healthcare Technologies,3,124,Wallau Plant,2026-07-01,235.00,33908.52,3768.18,2749.69,0,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,124,Wallau Plant,2026-08-01,239.00,33813.02,3697.00,1251.54,1,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,124,Wallau Plant,2026-09-01,240.00,36391.10,2349.13,3163.67,2,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,124,Wallau Plant,2026-10-01,245.00,35511.69,2821.67,2458.45,1,0.00
+GEA Group (sample),Food & Healthcare Technologies,3,124,Wallau Plant,2026-11-01,240.00,35909.66,3190.75,2060.37,2,0.00
+GEA Group (sample),Farm Technologies,3,130,Bönen Plant,2025-01-01,695.00,104080.79,11413.81,6370.90,3,0.00
+GEA Group (sample),Farm Technologies,3,130,Bönen Plant,2025-02-01,703.00,106136.51,4839.90,7585.58,5,10.00
+GEA Group (sample),Farm Technologies,3,130,Bönen Plant,2025-03-01,707.00,106785.03,10367.56,4013.77,3,3.00
+GEA Group (sample),Farm Technologies,3,130,Bönen Plant,2025-04-01,697.00,104079.57,7617.59,4906.37,4,0.00
+GEA Group (sample),Farm Technologies,3,130,Bönen Plant,2025-05-01,683.00,103785.51,12151.91,9329.65,4,4.00
+GEA Group (sample),Farm Technologies,3,130,Bönen Plant,2025-06-01,672.00,101391.48,9547.36,8420.97,6,1.00
+GEA Group (sample),Farm Technologies,3,130,Bönen Plant,2025-07-01,685.00,98172.68,9008.28,4352.08,3,13.00
+GEA Group (sample),Farm Technologies,3,130,Bönen Plant,2025-08-01,682.00,103313.75,5034.27,6670.06,3,13.00
+GEA Group (sample),Farm Technologies,3,130,Bönen Plant,2025-09-01,677.00,94737.31,8827.21,6855.74,6,30.00
+GEA Group (sample),Farm Technologies,3,130,Bönen Plant,2025-10-01,672.00,97315.16,10214.70,5157.88,2,0.00
+GEA Group (sample),Farm Technologies,3,130,Bönen Plant,2025-11-01,674.00,100313.50,5066.61,6177.52,7,16.00
+GEA Group (sample),Farm Technologies,3,130,Bönen Plant,2025-12-01,687.00,104341.17,4985.01,5492.56,2,0.00
+GEA Group (sample),Farm Technologies,3,130,Bönen Plant,2026-01-01,685.00,94905.07,7538.96,4905.71,1,0.00
+GEA Group (sample),Farm Technologies,3,130,Bönen Plant,2026-02-01,677.00,101852.68,9488.96,7412.72,2,0.00
+GEA Group (sample),Farm Technologies,3,130,Bönen Plant,2026-03-01,692.00,96351.97,10483.08,4985.19,3,0.00
+GEA Group (sample),Farm Technologies,3,130,Bönen Plant,2026-04-01,689.00,98785.51,5101.84,7647.36,1,0.00
+GEA Group (sample),Farm Technologies,3,130,Bönen Plant,2026-05-01,707.00,99499.16,5606.23,5155.36,1,0.00
+GEA Group (sample),Farm Technologies,3,130,Bönen Plant,2026-06-01,677.00,100568.77,6112.99,4702.44,7,28.00
+GEA Group (sample),Farm Technologies,3,130,Bönen Plant,2026-07-01,679.00,98872.02,4281.11,8234.39,7,0.00
+GEA Group (sample),Farm Technologies,3,130,Bönen Plant,2026-08-01,710.00,105082.60,11097.32,5345.57,2,29.00
+GEA Group (sample),Farm Technologies,3,130,Bönen Plant,2026-09-01,703.00,100077.11,9107.83,5108.19,3,9.00
+GEA Group (sample),Farm Technologies,3,130,Bönen Plant,2026-10-01,683.00,101952.07,10276.19,5537.97,4,28.00
+GEA Group (sample),Farm Technologies,3,130,Bönen Plant,2026-11-01,677.00,101971.02,4625.22,8003.54,0,0.00
+GEA Group (sample),Farm Technologies,3,131,Château-Thierry Plant,2025-01-01,303.00,41996.15,4904.25,2345.39,3,0.00
+GEA Group (sample),Farm Technologies,3,131,Château-Thierry Plant,2025-02-01,299.00,44884.36,3472.40,2594.12,0,0.00
+GEA Group (sample),Farm Technologies,3,131,Château-Thierry Plant,2025-03-01,293.00,43062.76,3429.49,2203.00,2,0.00
+GEA Group (sample),Farm Technologies,3,131,Château-Thierry Plant,2025-04-01,297.00,43454.74,4411.27,3384.58,1,0.00
+GEA Group (sample),Farm Technologies,3,131,Château-Thierry Plant,2025-05-01,302.00,44950.50,3105.26,2664.56,2,47.00
+GEA Group (sample),Farm Technologies,3,131,Château-Thierry Plant,2025-06-01,306.00,44146.86,2382.36,2275.30,0,0.00
+GEA Group (sample),Farm Technologies,3,131,Château-Thierry Plant,2025-07-01,297.00,42404.41,3728.94,2677.16,3,47.00
+GEA Group (sample),Farm Technologies,3,131,Château-Thierry Plant,2025-08-01,296.00,43843.06,3148.43,2501.82,0,0.00
+GEA Group (sample),Farm Technologies,3,131,Château-Thierry Plant,2025-09-01,300.00,44529.86,5282.04,3530.25,0,0.00
+GEA Group (sample),Farm Technologies,3,131,Château-Thierry Plant,2025-10-01,301.00,43950.40,5042.40,2310.58,2,0.00
+GEA Group (sample),Farm Technologies,3,131,Château-Thierry Plant,2025-11-01,296.00,41263.27,3234.46,1525.21,2,15.00
+GEA Group (sample),Farm Technologies,3,131,Château-Thierry Plant,2025-12-01,291.00,43804.10,4129.06,1779.37,3,29.00
+GEA Group (sample),Farm Technologies,3,131,Château-Thierry Plant,2026-01-01,294.00,42994.09,2931.25,2558.00,1,0.00
+GEA Group (sample),Farm Technologies,3,131,Château-Thierry Plant,2026-02-01,301.00,41834.14,2421.79,3363.49,0,0.00
+GEA Group (sample),Farm Technologies,3,131,Château-Thierry Plant,2026-03-01,307.00,45886.06,2134.77,3958.35,1,18.00
+GEA Group (sample),Farm Technologies,3,131,Château-Thierry Plant,2026-04-01,301.00,43171.53,3736.53,1678.03,3,13.00
+GEA Group (sample),Farm Technologies,3,131,Château-Thierry Plant,2026-05-01,305.00,42835.05,4860.89,1588.88,2,25.00
+GEA Group (sample),Farm Technologies,3,131,Château-Thierry Plant,2026-06-01,303.00,45189.89,1845.08,2738.67,2,6.00
+GEA Group (sample),Farm Technologies,3,131,Château-Thierry Plant,2026-07-01,301.00,45744.81,5234.54,3430.11,0,0.00
+GEA Group (sample),Farm Technologies,3,131,Château-Thierry Plant,2026-08-01,305.00,44628.73,3086.64,1457.71,0,0.00
+GEA Group (sample),Farm Technologies,3,131,Château-Thierry Plant,2026-09-01,291.00,43795.59,2298.07,2269.11,1,0.00
+GEA Group (sample),Farm Technologies,3,131,Château-Thierry Plant,2026-10-01,301.00,44858.34,4869.72,1942.70,3,0.00
+GEA Group (sample),Farm Technologies,3,131,Château-Thierry Plant,2026-11-01,298.00,44620.58,2929.15,1389.42,1,0.00
+GEA Group (sample),Farm Technologies,3,132,Kansas City Plant,2025-01-01,329.00,49197.55,5273.58,2714.81,3,0.00
+GEA Group (sample),Farm Technologies,3,132,Kansas City Plant,2025-02-01,332.00,48753.77,3197.27,2657.07,2,3.00
+GEA Group (sample),Farm Technologies,3,132,Kansas City Plant,2025-03-01,324.00,45378.83,5138.29,1459.19,4,0.00
+GEA Group (sample),Farm Technologies,3,132,Kansas City Plant,2025-04-01,322.00,46845.70,3043.46,2472.59,1,20.00
+GEA Group (sample),Farm Technologies,3,132,Kansas City Plant,2025-05-01,336.00,47672.56,3246.21,3599.51,4,0.00
+GEA Group (sample),Farm Technologies,3,132,Kansas City Plant,2025-06-01,330.00,47732.61,2239.35,1970.40,3,30.00
+GEA Group (sample),Farm Technologies,3,132,Kansas City Plant,2025-07-01,321.00,46491.80,4780.92,3572.57,1,3.00
+GEA Group (sample),Farm Technologies,3,132,Kansas City Plant,2025-08-01,336.00,50835.97,3010.44,3757.57,1,0.00
+GEA Group (sample),Farm Technologies,3,132,Kansas City Plant,2025-09-01,329.00,48986.96,2895.74,3908.04,2,0.00
+GEA Group (sample),Farm Technologies,3,132,Kansas City Plant,2025-10-01,325.00,44986.61,4919.13,1749.44,1,19.00
+GEA Group (sample),Farm Technologies,3,132,Kansas City Plant,2025-11-01,330.00,49227.28,2159.66,3955.49,1,0.00
+GEA Group (sample),Farm Technologies,3,132,Kansas City Plant,2025-12-01,338.00,49903.10,5732.32,1737.73,0,0.00
+GEA Group (sample),Farm Technologies,3,132,Kansas City Plant,2026-01-01,322.00,46963.53,4962.49,2460.13,3,23.00
+GEA Group (sample),Farm Technologies,3,132,Kansas City Plant,2026-02-01,335.00,47141.10,3240.61,2123.53,3,0.00
+GEA Group (sample),Farm Technologies,3,132,Kansas City Plant,2026-03-01,322.00,48164.10,3091.11,3315.31,1,0.00
+GEA Group (sample),Farm Technologies,3,132,Kansas City Plant,2026-04-01,336.00,49911.18,2025.59,3375.26,1,0.00
+GEA Group (sample),Farm Technologies,3,132,Kansas City Plant,2026-05-01,334.00,47013.86,4555.90,3721.97,0,0.00
+GEA Group (sample),Farm Technologies,3,132,Kansas City Plant,2026-06-01,339.00,51486.86,5393.48,4024.93,3,0.00
+GEA Group (sample),Farm Technologies,3,132,Kansas City Plant,2026-07-01,339.00,51449.38,4093.14,3989.15,1,0.00
+GEA Group (sample),Farm Technologies,3,132,Kansas City Plant,2026-08-01,337.00,50598.36,2618.66,2847.99,1,0.00
+GEA Group (sample),Farm Technologies,3,132,Kansas City Plant,2026-09-01,333.00,46735.68,3706.80,2956.77,0,0.00
+GEA Group (sample),Farm Technologies,3,132,Kansas City Plant,2026-10-01,325.00,49339.39,5864.91,2060.69,0,0.00
+GEA Group (sample),Farm Technologies,3,132,Kansas City Plant,2026-11-01,327.00,47954.37,3954.56,2305.04,2,19.00
+GEA Group (sample),Farm Technologies,3,133,Kraków Plant,2025-01-01,411.00,61331.25,4757.63,3285.41,1,0.00
+GEA Group (sample),Farm Technologies,3,133,Kraków Plant,2025-02-01,430.00,63290.28,7092.46,5444.38,1,0.00
+GEA Group (sample),Farm Technologies,3,133,Kraków Plant,2025-03-01,427.00,62664.19,6928.43,4190.12,2,0.00
+GEA Group (sample),Farm Technologies,3,133,Kraków Plant,2025-04-01,408.00,60630.15,6333.25,4284.69,2,0.00
+GEA Group (sample),Farm Technologies,3,133,Kraków Plant,2025-05-01,414.00,60124.32,3092.07,4180.22,3,17.00
+GEA Group (sample),Farm Technologies,3,133,Kraków Plant,2025-06-01,421.00,61785.92,4238.53,3307.06,1,0.00
+GEA Group (sample),Farm Technologies,3,133,Kraków Plant,2025-07-01,418.00,62028.69,3046.15,2853.94,3,0.00
+GEA Group (sample),Farm Technologies,3,133,Kraków Plant,2025-08-01,421.00,61958.14,2926.71,4750.99,1,11.00
+GEA Group (sample),Farm Technologies,3,133,Kraków Plant,2025-09-01,424.00,59775.74,5647.31,4975.30,1,0.00
+GEA Group (sample),Farm Technologies,3,133,Kraków Plant,2025-10-01,420.00,58515.12,6075.12,2101.02,3,0.00
+GEA Group (sample),Farm Technologies,3,133,Kraków Plant,2025-11-01,427.00,59986.74,3988.32,5241.37,3,0.00
+GEA Group (sample),Farm Technologies,3,133,Kraków Plant,2025-12-01,411.00,58360.71,6235.58,2191.00,3,0.00
+GEA Group (sample),Farm Technologies,3,133,Kraków Plant,2026-01-01,430.00,60584.64,6418.05,4838.02,2,0.00
+GEA Group (sample),Farm Technologies,3,133,Kraków Plant,2026-02-01,418.00,62748.21,6254.63,4163.98,0,0.00
+GEA Group (sample),Farm Technologies,3,133,Kraków Plant,2026-03-01,421.00,61679.81,6805.56,5350.62,4,0.00
+GEA Group (sample),Farm Technologies,3,133,Kraków Plant,2026-04-01,424.00,59941.81,2914.86,4179.27,3,0.00
+GEA Group (sample),Farm Technologies,3,133,Kraków Plant,2026-05-01,421.00,62991.47,6673.95,4860.95,3,13.00
+GEA Group (sample),Farm Technologies,3,133,Kraków Plant,2026-06-01,427.00,62874.72,3480.54,4908.76,5,32.00
+GEA Group (sample),Farm Technologies,3,133,Kraków Plant,2026-07-01,430.00,64680.51,6588.54,3145.46,3,7.00
+GEA Group (sample),Farm Technologies,3,133,Kraków Plant,2026-08-01,410.00,59610.25,6356.65,3676.35,4,0.00
+GEA Group (sample),Farm Technologies,3,133,Kraków Plant,2026-09-01,413.00,60108.43,3324.30,4451.67,1,0.00
+GEA Group (sample),Farm Technologies,3,133,Kraków Plant,2026-10-01,425.00,59165.28,3626.97,2998.09,1,0.00
+GEA Group (sample),Farm Technologies,3,133,Kraków Plant,2026-11-01,418.00,58497.93,2847.17,3351.20,2,0.00
+GEA Group (sample),Farm Technologies,3,134,Hamilton Plant,2025-01-01,185.00,27009.32,1893.99,2267.10,1,0.00
+GEA Group (sample),Farm Technologies,3,134,Hamilton Plant,2025-02-01,188.00,26508.45,2046.69,2067.26,0,0.00
+GEA Group (sample),Farm Technologies,3,134,Hamilton Plant,2025-03-01,190.00,27645.67,3248.66,1313.68,0,0.00
+GEA Group (sample),Farm Technologies,3,134,Hamilton Plant,2025-04-01,191.00,27005.81,1942.61,857.90,1,0.00
+GEA Group (sample),Farm Technologies,3,134,Hamilton Plant,2025-05-01,194.00,27526.31,2705.30,1829.62,0,0.00
+GEA Group (sample),Farm Technologies,3,134,Hamilton Plant,2025-06-01,186.00,26254.43,1103.40,1299.65,2,0.00
+GEA Group (sample),Farm Technologies,3,134,Hamilton Plant,2025-07-01,192.00,27837.65,1356.62,1739.66,1,0.00
+GEA Group (sample),Farm Technologies,3,134,Hamilton Plant,2025-08-01,193.00,28883.53,1390.49,2484.48,2,0.00
+GEA Group (sample),Farm Technologies,3,134,Hamilton Plant,2025-09-01,188.00,27650.14,1599.91,1965.23,2,0.00
+GEA Group (sample),Farm Technologies,3,134,Hamilton Plant,2025-10-01,193.00,27977.67,3261.11,2450.67,0,0.00
+GEA Group (sample),Farm Technologies,3,134,Hamilton Plant,2025-11-01,190.00,28141.60,1799.82,2200.79,1,0.00
+GEA Group (sample),Farm Technologies,3,134,Hamilton Plant,2025-12-01,188.00,27307.50,1435.87,2285.87,0,0.00
+GEA Group (sample),Farm Technologies,3,134,Hamilton Plant,2026-01-01,185.00,27010.98,1643.98,1713.98,2,23.00
+GEA Group (sample),Farm Technologies,3,134,Hamilton Plant,2026-02-01,195.00,27778.51,2497.84,1877.69,2,0.00
+GEA Group (sample),Farm Technologies,3,134,Hamilton Plant,2026-03-01,188.00,27584.27,2464.90,1060.80,0,0.00
+GEA Group (sample),Farm Technologies,3,134,Hamilton Plant,2026-04-01,192.00,27434.15,2267.38,1179.89,2,13.00
+GEA Group (sample),Farm Technologies,3,134,Hamilton Plant,2026-05-01,191.00,26378.11,1266.24,1078.17,0,0.00
+GEA Group (sample),Farm Technologies,3,134,Hamilton Plant,2026-06-01,190.00,27868.76,2551.97,1322.43,0,0.00
+GEA Group (sample),Farm Technologies,3,134,Hamilton Plant,2026-07-01,191.00,27422.41,1711.38,991.30,1,8.00
+GEA Group (sample),Farm Technologies,3,134,Hamilton Plant,2026-08-01,185.00,27262.43,2419.94,2100.50,2,0.00
+GEA Group (sample),Farm Technologies,3,134,Hamilton Plant,2026-09-01,195.00,27483.70,1401.57,2079.71,1,0.00
+GEA Group (sample),Farm Technologies,3,134,Hamilton Plant,2026-10-01,188.00,26238.20,1156.97,926.07,2,0.00
+GEA Group (sample),Farm Technologies,3,134,Hamilton Plant,2026-11-01,190.00,26842.37,1254.95,1378.27,3,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,140,Hildesheim Plant,2025-01-01,555.00,80777.79,5278.06,2832.90,2,5.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,140,Hildesheim Plant,2025-02-01,576.00,82712.28,8734.96,3960.32,1,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,140,Hildesheim Plant,2025-03-01,570.00,83746.51,7381.78,3560.69,2,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,140,Hildesheim Plant,2025-04-01,574.00,83035.69,6712.40,2780.38,3,14.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,140,Hildesheim Plant,2025-05-01,545.00,76780.57,4634.10,5779.29,2,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,140,Hildesheim Plant,2025-06-01,549.00,81721.54,4079.32,2786.88,3,8.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,140,Hildesheim Plant,2025-07-01,572.00,80004.02,6604.12,7041.16,8,13.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,140,Hildesheim Plant,2025-08-01,567.00,81264.20,6764.57,6086.77,4,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,140,Hildesheim Plant,2025-09-01,550.00,78057.42,5795.04,5464.16,3,8.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,140,Hildesheim Plant,2025-10-01,577.00,85265.06,8026.71,4971.35,3,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,140,Hildesheim Plant,2025-11-01,544.00,77815.07,4911.24,2591.48,3,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,140,Hildesheim Plant,2025-12-01,555.00,82135.77,6757.93,6452.14,5,51.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,140,Hildesheim Plant,2026-01-01,569.00,80229.48,7508.58,2856.08,2,24.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,140,Hildesheim Plant,2026-02-01,558.00,80363.98,8890.09,4911.80,3,13.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,140,Hildesheim Plant,2026-03-01,566.00,82996.56,4371.86,3151.76,5,46.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,140,Hildesheim Plant,2026-04-01,577.00,83508.31,8685.45,6056.56,0,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,140,Hildesheim Plant,2026-05-01,576.00,83966.00,9994.66,5722.20,2,5.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,140,Hildesheim Plant,2026-06-01,554.00,81656.55,6816.02,3338.45,1,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,140,Hildesheim Plant,2026-07-01,559.00,81475.55,6457.32,7139.61,1,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,140,Hildesheim Plant,2026-08-01,574.00,84867.14,8455.12,4525.55,5,18.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,140,Hildesheim Plant,2026-09-01,561.00,82417.46,5315.22,2862.40,2,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,140,Hildesheim Plant,2026-10-01,544.00,75856.24,6338.08,2993.99,3,25.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,140,Hildesheim Plant,2026-11-01,555.00,79424.89,8560.92,4104.06,5,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,141,Berlin Plant,2025-01-01,482.00,68526.84,5757.13,4868.77,1,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,141,Berlin Plant,2025-02-01,460.00,64462.61,2691.01,4089.11,2,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,141,Berlin Plant,2025-03-01,459.00,63563.42,5769.47,4376.02,2,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,141,Berlin Plant,2025-04-01,460.00,64297.13,4093.03,4649.28,4,17.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,141,Berlin Plant,2025-05-01,471.00,68547.94,5940.79,4470.77,1,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,141,Berlin Plant,2025-06-01,471.00,69693.19,4250.49,4492.62,3,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,141,Berlin Plant,2025-07-01,479.00,70275.35,5432.53,5198.42,1,15.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,141,Berlin Plant,2025-08-01,471.00,68942.66,3834.09,5871.90,1,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,141,Berlin Plant,2025-09-01,462.00,66287.05,5779.35,5193.76,2,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,141,Berlin Plant,2025-10-01,480.00,68966.73,8026.53,2909.84,5,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,141,Berlin Plant,2025-11-01,459.00,69292.79,3754.11,5953.74,3,27.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,141,Berlin Plant,2025-12-01,465.00,70381.67,7271.23,5462.03,3,21.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,141,Berlin Plant,2026-01-01,465.00,69769.02,3059.14,2780.57,2,26.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,141,Berlin Plant,2026-02-01,478.00,68065.78,5823.01,3496.13,0,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,141,Berlin Plant,2026-03-01,473.00,71055.05,8065.80,3982.06,1,6.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,141,Berlin Plant,2026-04-01,464.00,65313.46,4990.17,4990.07,2,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,141,Berlin Plant,2026-05-01,459.00,69530.09,7960.53,5523.35,3,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,141,Berlin Plant,2026-06-01,459.00,67057.17,6011.02,5504.93,6,21.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,141,Berlin Plant,2026-07-01,478.00,71640.91,7563.35,4356.64,4,9.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,141,Berlin Plant,2026-08-01,469.00,68663.78,4232.81,3895.83,3,20.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,141,Berlin Plant,2026-09-01,469.00,69377.71,4430.69,4333.52,0,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,141,Berlin Plant,2026-10-01,472.00,65371.33,5277.89,5666.13,4,41.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,141,Berlin Plant,2026-11-01,461.00,64840.75,7404.69,3331.78,3,23.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,142,Lublin Plant,2025-01-01,506.00,71183.10,7727.52,4303.81,1,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,142,Lublin Plant,2025-02-01,517.00,77440.99,8446.71,5694.93,2,27.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,142,Lublin Plant,2025-03-01,510.00,73788.53,6528.58,3933.17,4,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,142,Lublin Plant,2025-04-01,532.00,74389.80,8390.51,3517.07,1,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,142,Lublin Plant,2025-05-01,529.00,78210.18,8303.95,6019.48,2,1.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,142,Lublin Plant,2025-06-01,523.00,76317.12,5979.77,6713.56,2,16.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,142,Lublin Plant,2025-07-01,533.00,76709.80,5417.01,5917.82,5,16.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,142,Lublin Plant,2025-08-01,531.00,73347.31,5340.17,3048.29,1,23.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,142,Lublin Plant,2025-09-01,521.00,76761.52,7135.87,3437.84,4,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,142,Lublin Plant,2025-10-01,507.00,74390.43,6144.44,4523.32,1,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,142,Lublin Plant,2025-11-01,520.00,75065.95,3170.51,5544.46,4,6.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,142,Lublin Plant,2025-12-01,535.00,79870.34,4659.96,3935.23,2,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,142,Lublin Plant,2026-01-01,532.00,74631.79,5325.33,4705.28,6,7.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,142,Lublin Plant,2026-02-01,515.00,77739.30,8091.05,4051.40,0,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,142,Lublin Plant,2026-03-01,508.00,73579.01,3849.50,4541.62,4,8.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,142,Lublin Plant,2026-04-01,535.00,81085.24,8529.90,3548.15,3,35.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,142,Lublin Plant,2026-05-01,507.00,72714.98,3641.38,5328.25,3,12.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,142,Lublin Plant,2026-06-01,529.00,75070.42,3103.87,5527.74,2,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,142,Lublin Plant,2026-07-01,534.00,74440.86,3618.57,4970.19,1,19.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,142,Lublin Plant,2026-08-01,532.00,75022.78,8618.76,2525.92,5,24.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,142,Lublin Plant,2026-09-01,521.00,76602.00,3883.12,3862.05,5,8.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,142,Lublin Plant,2026-10-01,509.00,71935.50,7794.78,2670.91,0,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,142,Lublin Plant,2026-11-01,530.00,75931.45,8286.00,3165.61,2,30.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,143,Monterrey Plant,2025-01-01,369.00,55965.33,5855.88,3036.95,2,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,143,Monterrey Plant,2025-02-01,369.00,52535.01,5884.33,3059.66,3,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,143,Monterrey Plant,2025-03-01,384.00,55548.21,5002.85,3948.87,4,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,143,Monterrey Plant,2025-04-01,389.00,57887.74,6512.90,4982.29,3,14.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,143,Monterrey Plant,2025-05-01,370.00,53387.75,5564.70,4800.59,2,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,143,Monterrey Plant,2025-06-01,384.00,57739.83,4721.23,1792.26,2,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,143,Monterrey Plant,2025-07-01,384.00,54427.85,4490.98,4713.23,2,24.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,143,Monterrey Plant,2025-08-01,381.00,56729.50,5699.52,4316.36,3,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,143,Monterrey Plant,2025-09-01,371.00,51840.71,5302.25,1664.16,1,10.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,143,Monterrey Plant,2025-10-01,385.00,55576.10,3182.66,4508.69,0,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,143,Monterrey Plant,2025-11-01,375.00,56964.33,6675.05,1951.96,3,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,143,Monterrey Plant,2025-12-01,383.00,55409.43,5367.32,4051.65,0,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,143,Monterrey Plant,2026-01-01,369.00,55444.05,4870.96,3054.60,3,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,143,Monterrey Plant,2026-02-01,384.00,55330.45,2527.69,4220.14,2,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,143,Monterrey Plant,2026-03-01,379.00,53518.56,2667.36,3779.11,1,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,143,Monterrey Plant,2026-04-01,382.00,54192.33,3000.01,4626.78,1,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,143,Monterrey Plant,2026-05-01,378.00,54393.53,6124.47,3601.21,3,11.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,143,Monterrey Plant,2026-06-01,389.00,56018.08,3745.09,1941.94,1,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,143,Monterrey Plant,2026-07-01,382.00,57385.58,6267.05,2772.65,4,10.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,143,Monterrey Plant,2026-08-01,377.00,57112.77,4796.47,2066.95,2,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,143,Monterrey Plant,2026-09-01,375.00,52782.56,3395.09,2261.00,2,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,143,Monterrey Plant,2026-10-01,373.00,54890.93,3359.56,3468.86,4,28.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,143,Monterrey Plant,2026-11-01,389.00,54877.91,4938.26,3389.10,3,5.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,144,Mumbai Plant,2025-01-01,442.00,62342.40,3828.48,2497.03,1,5.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,144,Mumbai Plant,2025-02-01,446.00,63794.64,3382.07,3828.42,1,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,144,Mumbai Plant,2025-03-01,448.00,63273.31,2671.27,2495.40,2,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,144,Mumbai Plant,2025-04-01,451.00,65301.97,4151.01,4270.86,2,25.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,144,Mumbai Plant,2025-05-01,457.00,65909.67,7084.89,3546.89,4,5.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,144,Mumbai Plant,2025-06-01,439.00,66246.52,4126.94,3144.31,1,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,144,Mumbai Plant,2025-07-01,447.00,65643.52,4529.14,5291.26,3,16.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,144,Mumbai Plant,2025-08-01,437.00,64021.56,6718.14,2450.97,2,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,144,Mumbai Plant,2025-09-01,438.00,62854.34,6657.93,2445.22,5,4.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,144,Mumbai Plant,2025-10-01,442.00,63810.69,6755.24,2809.11,1,28.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,144,Mumbai Plant,2025-11-01,448.00,67910.36,6285.34,5706.83,5,42.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,144,Mumbai Plant,2025-12-01,440.00,61998.64,4482.39,2184.82,4,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,144,Mumbai Plant,2026-01-01,440.00,62140.46,6234.82,2707.94,3,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,144,Mumbai Plant,2026-02-01,450.00,67244.02,4156.09,5733.07,2,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,144,Mumbai Plant,2026-03-01,455.00,65630.64,5208.14,2945.15,3,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,144,Mumbai Plant,2026-04-01,452.00,63750.00,5545.53,3485.16,0,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,144,Mumbai Plant,2026-05-01,456.00,68854.53,5744.81,4120.09,2,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,144,Mumbai Plant,2026-06-01,440.00,63831.82,6142.98,3583.70,6,23.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,144,Mumbai Plant,2026-07-01,441.00,63724.23,3810.66,4854.75,3,20.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,144,Mumbai Plant,2026-08-01,460.00,67741.60,3279.33,4664.57,2,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,144,Mumbai Plant,2026-09-01,452.00,68672.76,6429.23,5073.68,2,30.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,144,Mumbai Plant,2026-10-01,448.00,64752.25,5174.52,4805.14,3,0.00
+GEA Group (sample),Heating & Refrigeration Technologies,3,144,Mumbai Plant,2026-11-01,447.00,62729.20,7320.34,5051.60,0,0.00

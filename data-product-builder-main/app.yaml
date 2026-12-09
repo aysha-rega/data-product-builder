@@ -1,0 +1,30 @@
+# The Databricks App (v5): what it runs and its settings. No credentials here. The app signs in as its own service
+# principal; values that need resources come from them (valueFrom); the person using it signs in with their own
+# token for Unity Catalog and previews (user authorization, scope "sql").
+command: ["python", "app.py"]
+
+env:
+  - name: PLATFORM
+    value: "databricks"
+  - name: CATALOG_SOURCE                 # Unity Catalog, as the signed-in user
+    value: "databricks"
+  - name: DBT_TARGET                     # previews and builds on the SQL warehouse
+    value: "databricks"
+  - name: UC_CATALOG                     # bronze, silver, gold, and each request's review schema
+    value: "hse_dataproducts"
+  - name: GITHUB_REPO                    # the repo with the dbt projects (dbt_hse/, dbt_gea/)
+    value: "karthikrajaRagavan/dbt-projects"
+  - name: GITHUB_TOKEN                   # app resource: the secret with a fine-grained token for that repo only
+    valueFrom: "github-token"
+  - name: WAREHOUSE_ID                   # app resource: the SQL warehouse, CAN USE
+    valueFrom: "sql-warehouse"
+  - name: SERVING_ENDPOINT               # app resource: the model the assistant runs on (Qwen 3.5), CAN QUERY
+    valueFrom: "serving-endpoint"
+  - name: ORG_NAME
+    value: "GEA"
+  - name: RECONCILE_EVERY                # seconds between checks of open review requests on GitHub
+    value: "60"
+  - name: FRONTEND_DIST                  # the built screens, next to this file
+    value: "frontend_dist"
+# Requests, chat history and folders are kept in memory (DATABASE_URL unset): a restart clears them. Set
+# DATABASE_URL to a Lakebase or Postgres URL to keep them.

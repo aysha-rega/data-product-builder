@@ -1,0 +1,15 @@
+fastapi==0.141.1
+uvicorn==0.54.0
+sqlalchemy==2.1.10
+psycopg[binary]==3.3.2     # Lakebase is Postgres
+pydantic==2.12.5
+databricks-sdk==0.77.0
+truststore==0.10.5
+google-adk==2.10.0
+litellm==1.112.1          # ADK's way to the Databricks serving endpoint; not 1.82.7 or 1.82.8 (tampered on PyPI)
+datacontract-cli==1.2.12
+dbt-core==1.11.8          # dbt-databricks 1.11.8 needs dbt-core below 1.11.9; 1.12+ fails to install behind the proxy
+dbt-databricks==1.11.8
+dbt-duckdb==1.10.1        # local mode
+PyYAML==6.0.3
+jsonschema==4.26.0
