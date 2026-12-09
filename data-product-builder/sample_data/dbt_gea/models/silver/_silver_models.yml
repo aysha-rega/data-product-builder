@@ -1,0 +1,79 @@
+version: 2
+
+models:
+  - name: slv_gea_org_units
+    description: One row per organisational unit - the GEA group, its five divisions and their plants.
+    columns:
+      - {name: org_unit_id, data_type: integer, description: "The unit's id.", data_tests: [not_null, unique]}
+      - {name: org_unit_name, data_type: string, description: "The unit's name."}
+      - {name: parent_org_unit_id, data_type: integer, description: "The unit it belongs to (empty for the group)."}
+      - {name: org_level, data_type: string, description: "group, division or plant"}
+      - {name: lft, data_type: integer, description: "Nested-set left bound (units inside have lft between lft and rgt)."}
+      - {name: rgt, data_type: integer, description: "Nested-set right bound."}
+
+  - name: slv_gea_incidents
+    description: One row per safety event, typed and cleaned, with injury, recordable, lost-time and near-miss flags.
+    columns:
+      - {name: incident_id, data_type: integer, description: "The event's id.", data_tests: [not_null, unique]}
+      - {name: plant_id, data_type: integer, description: "The plant where it happened.", data_tests: [not_null]}
+      - {name: plant_name, data_type: string, description: "The plant's name."}
+      - {name: division, data_type: string, description: "The GEA division the plant belongs to."}
+      - {name: country_code, data_type: string, description: "The plant's country (ISO 3166 alpha-3)."}
+      - {name: incident_at, data_type: timestamp, description: "When it happened."}
+      - {name: incident_date, data_type: date, description: "The day it happened."}
+      - name: observation_type
+        data_type: string
+        description: near_miss, unsafe_condition, first_aid, medical_treatment, lost_time_injury or property_damage
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [near_miss, unsafe_condition, first_aid, medical_treatment, lost_time_injury, property_damage]
+      - {name: observation_group, data_type: string, description: "near_miss_observation, injury or damage"}
+      - {name: is_closed, data_type: boolean, description: "Whether the event's follow-up is closed."}
+      - {name: has_consequences, data_type: boolean, description: "Whether it led to an injury or damage."}
+      - {name: cost, data_type: decimal, description: "The event's cost in EUR (empty when unknown)."}
+      - {name: person_type, data_type: string, description: "employee, temporary_worker, contractor or visitor"}
+      - name: reported_by_id
+        data_type: integer
+        description: The person who reported it. Personal data.
+        config: {meta: {pii: true}}
+      - name: external_person_name
+        data_type: string
+        description: The contractor or visitor involved, if any. Personal data.
+        config: {meta: {pii: true}}
+      - {name: fiscal_year, data_type: string, description: "The fiscal year, like FY2026."}
+      - {name: fiscal_quarter, data_type: integer, description: "The fiscal quarter (1-4)."}
+      - {name: is_injury, data_type: boolean, description: "First aid, medical treatment or lost-time injury."}
+      - {name: is_recordable, data_type: boolean, description: "Medical treatment or lost-time injury (recordable)."}
+      - {name: is_lost_time, data_type: boolean, description: "A lost-time injury."}
+      - {name: is_near_miss, data_type: boolean, description: "A near miss."}
+
+  - name: slv_gea_working_hours
+    description: One row per plant per month - people, hours worked, injuries and lost days.
+    columns:
+      - {name: plant_id, data_type: integer, description: "The plant.", data_tests: [not_null]}
+      - {name: plant_name, data_type: string, description: "The plant's name."}
+      - {name: division, data_type: string, description: "The GEA division the plant belongs to."}
+      - {name: work_month, data_type: date, description: "The month (its first day).", data_tests: [not_null]}
+      - {name: employees, data_type: decimal, description: "Headcount that month."}
+      - {name: hours_own_staff, data_type: decimal, description: "Hours worked by GEA staff."}
+      - {name: hours_temporary_workers, data_type: decimal, description: "Hours worked by temporary workers."}
+      - {name: hours_external, data_type: decimal, description: "Hours worked by external people (contractors)."}
+      - {name: hours_worked, data_type: decimal, description: "All hours worked (own staff + temporary + external)."}
+      - {name: injuries, data_type: integer, description: "Injuries that month (first aid, medical treatment, lost time)."}
+      - {name: lost_days, data_type: decimal, description: "Days lost to injuries that month."}
+
+  - name: slv_gea_measures
+    description: One row per corrective or preventive action.
+    columns:
+      - {name: measure_id, data_type: integer, description: "The action's id.", data_tests: [not_null, unique]}
+      - {name: serial_number, data_type: string, description: "The action's number, like M-00042."}
+      - {name: action_text, data_type: string, description: "What needs to be done."}
+      - {name: priority, data_type: string, description: "high, medium or low"}
+      - {name: is_closed, data_type: boolean, description: "Whether the action is done."}
+      - {name: is_central, data_type: boolean, description: "Whether it's relevant across GEA."}
+      - {name: plant_id, data_type: integer, description: "The plant responsible for it.", data_tests: [not_null]}
+      - {name: created_by_plant_id, data_type: integer, description: "The plant that raised it."}
+      - {name: source, data_type: string, description: "What raised it: incident, audit or inspection."}
+      - {name: created_at, data_type: timestamp, description: "When it was raised."}
+      - {name: created_date, data_type: date, description: "The day it was raised."}

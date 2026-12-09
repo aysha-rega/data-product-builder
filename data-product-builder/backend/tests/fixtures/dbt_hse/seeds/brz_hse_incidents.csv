@@ -1,0 +1,13 @@
+incident_id,site_id,incident_date,incident_type,is_recordable,is_lost_time,days_lost,reported_by
+9001,S01,2026-10-03,injury,true,true,4,Maria Lopez
+9002,S01,2026-10-14,near_miss,false,false,0,James Chen
+9003,S01,2026-10-27,first_aid,false,false,0,Maria Lopez
+9004,S01,2026-11-05,injury,true,false,0,Priya Shah
+9005,S01,2026-11-18,near_miss,false,false,0,James Chen
+9006,S02,2026-10-09,injury,true,true,7,Tom Baker
+9007,S02,2026-10-22,near_miss,false,false,0,Ana Silva
+9008,S02,2026-11-11,illness,true,false,0,Tom Baker
+9009,S02,2026-11-25,injury,true,true,2,Ana Silva
+9010,S03,2026-10-16,near_miss,false,false,0,Lee Wong
+9011,S03,2026-11-08,first_aid,false,false,0,Lee Wong
+9012,S03,2026-11-29,injury,true,false,0,Sam Patel

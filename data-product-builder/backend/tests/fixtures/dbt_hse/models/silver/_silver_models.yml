@@ -1,0 +1,52 @@
+version: 2
+
+models:
+  - name: slv_hse_sites
+    description: One row per site.
+    columns:
+      - name: site_id
+        data_type: string
+        data_tests: [not_null, unique]
+      - name: site_name
+        data_type: string
+      - name: region
+        data_type: string
+      - name: country
+        data_type: string
+
+  - name: slv_hse_incidents
+    description: One row per incident, typed and cleaned.
+    columns:
+      - name: incident_id
+        data_type: integer
+        data_tests: [not_null, unique]
+      - name: site_id
+        data_type: string
+        data_tests: [not_null]
+      - name: incident_date
+        data_type: date
+      - name: incident_type
+        data_type: string
+        description: injury, illness, first_aid or near_miss
+      - name: is_recordable
+        data_type: boolean
+      - name: is_lost_time
+        data_type: boolean
+      - name: days_lost
+        data_type: integer
+      - name: reported_by
+        data_type: string
+        description: Who reported it. Personal data.
+        config:
+          tags: [pii]
+
+  - name: slv_hse_hours_worked
+    description: Hours worked, one row per site per month.
+    columns:
+      - name: site_id
+        data_type: string
+        data_tests: [not_null]
+      - name: work_month
+        data_type: date
+      - name: hours_worked
+        data_type: integer

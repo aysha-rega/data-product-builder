@@ -1,0 +1,14 @@
+.deploy/
+backend/.venv/
+frontend/node_modules/
+frontend/dist/
+frontend/test-results/
+backend/.local/
+*.db
+*.duckdb
+*.duckdb.wal
+__pycache__/
+.pytest_cache/
+target/
+logs/
+.DS_Store

@@ -1,0 +1,15 @@
+version: 2
+
+# Bronze: the raw HSE tables in Unity Catalog (<catalog>.bronze), as sql/02_bronze_sample_data.sql made them.
+# Locally the database is the DuckDB file (demo) and the tables are the seeds.
+sources:
+  - name: bronze
+    database: "{{ env_var('UC_CATALOG', 'demo') if target.name == 'databricks' else 'demo' }}"
+    schema: bronze
+    tables:
+      - name: brz_hse_sites
+        description: The raw site list from Quentic.
+      - name: brz_hse_incidents
+        description: The raw incident records from Quentic.
+      - name: brz_hse_hours_worked
+        description: The raw hours worked per site per month from Quentic.
