@@ -1,0 +1,32 @@
+id,name,parent_org_id,lft,rgt,level
+1,GEA Group (sample),,1,62,1
+10,Separation & Flow Technologies,1,2,13,2
+11,Liquid & Powder Technologies,1,14,25,2
+12,Food & Healthcare Technologies,1,26,37,2
+13,Farm Technologies,1,38,49,2
+14,Heating & Refrigeration Technologies,1,50,61,2
+100,Oelde Plant,10,3,4,3
+101,Kolding Plant,10,5,6,3
+102,Tilburg Plant,10,7,8,3
+103,Pune Plant,10,9,10,3
+104,Naperville Plant,10,11,12,3
+110,Düsseldorf Plant,11,15,16,3
+111,Skanderborg Plant,11,17,18,3
+112,Bologna Plant,11,19,20,3
+113,Jiangyin Plant,11,21,22,3
+114,Galesburg Plant,11,23,24,3
+120,Ahaus Plant,12,27,28,3
+121,Lyon Plant,12,29,30,3
+122,Alcobendas Plant,12,31,32,3
+123,Bakel Plant,12,33,34,3
+124,Wallau Plant,12,35,36,3
+130,Bönen Plant,13,39,40,3
+131,Château-Thierry Plant,13,41,42,3
+132,Kansas City Plant,13,43,44,3
+133,Kraków Plant,13,45,46,3
+134,Hamilton Plant,13,47,48,3
+140,Hildesheim Plant,14,51,52,3
+141,Berlin Plant,14,53,54,3
+142,Lublin Plant,14,55,56,3
+143,Monterrey Plant,14,57,58,3
+144,Mumbai Plant,14,59,60,3

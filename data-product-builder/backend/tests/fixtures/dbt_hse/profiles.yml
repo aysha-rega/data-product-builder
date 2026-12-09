@@ -1,0 +1,19 @@
+# Two targets: local (DuckDB, for trying it on a laptop) and databricks (a SQL warehouse, as the Databricks App).
+# On Databricks every value comes from the app's environment: no token or secret is in this file.
+dbt_hse:
+  target: local
+  outputs:
+    local:
+      type: duckdb
+      path: demo.duckdb
+      threads: 1
+    databricks:
+      type: databricks
+      catalog: "{{ env_var('UC_CATALOG', 'hse_dataproducts') }}"
+      schema: default
+      host: "{{ env_var('DBT_DATABRICKS_HOST', 'not-set') }}"
+      http_path: "{{ env_var('DBT_DATABRICKS_HTTP_PATH', 'not-set') }}"
+      auth_type: oauth
+      client_id: "{{ env_var('DATABRICKS_CLIENT_ID', '') }}"
+      client_secret: "{{ env_var('DATABRICKS_CLIENT_SECRET', '') }}"
+      threads: 4

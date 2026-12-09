@@ -1,0 +1,145 @@
+# The KPI library: one entry per KPI, as data. Engineers edit this file; others use the app's KPI library screen,
+# which raises a pull request. The repo's kpi_library.yaml, when there is one, is the source of truth; this copy ships
+# with the app as the starting point. Constants are regulatory: change them only with the KPI's owner.
+#
+# shape: ratio (numerator × constant ÷ denominator) | aggregate (totals) | detail (rows)
+# filters: [{column, op, value}]   op: = != > >= < <= in
+
+- name: trir
+  title: Total Recordable Incident Rate (TRIR)
+  definition: Recordable incidents per 200,000 hours worked (100 employees, 40 hours a week, 50 weeks), by site and month.
+  shape: ratio
+  grain: {columns: [site_id], time_grain: month}
+  numerator:
+    name: recordable_incidents
+    source: slv_hse_incidents
+    aggregate: count
+    column: incident_id
+    filters: [{column: is_recordable, op: "=", value: true}]
+    time_column: incident_date
+  denominator:
+    name: hours_worked
+    source: slv_hse_hours_worked
+    aggregate: sum
+    column: hours_worked
+    time_column: work_month
+  constant: 200000
+  output: trir
+  round: 2
+  owner: HSE analytics
+
+- name: ltifr
+  title: Lost Time Injury Frequency Rate (LTIFR)
+  definition: Lost-time incidents per 1,000,000 hours worked, by site and month.
+  shape: ratio
+  grain: {columns: [site_id], time_grain: month}
+  numerator:
+    name: lost_time_incidents
+    source: slv_hse_incidents
+    aggregate: count
+    column: incident_id
+    filters: [{column: is_lost_time, op: "=", value: true}]
+    time_column: incident_date
+  denominator:
+    name: hours_worked
+    source: slv_hse_hours_worked
+    aggregate: sum
+    column: hours_worked
+    time_column: work_month
+  constant: 1000000
+  output: ltifr
+  round: 2
+  owner: HSE analytics
+
+- name: near_miss_ratio
+  title: Near-miss ratio
+  definition: Near misses reported for each recordable incident, by site and month; null when there were no recordable incidents.
+  shape: ratio
+  grain: {columns: [site_id], time_grain: month}
+  numerator:
+    name: near_misses
+    source: slv_hse_incidents
+    aggregate: count
+    column: incident_id
+    filters: [{column: incident_type, op: "=", value: near_miss}]
+    time_column: incident_date
+  denominator:
+    name: recordable_incidents
+    source: slv_hse_incidents
+    aggregate: count
+    column: incident_id
+    filters: [{column: is_recordable, op: "=", value: true}]
+    time_column: incident_date
+  constant: 1
+  output: near_miss_ratio
+  round: 2
+  owner: HSE analytics
+
+- name: ca_closure_rate
+  title: Corrective action closure rate
+  definition: Corrective actions closed on time, as a share of those due, by site and month.
+  shape: ratio
+  grain: {columns: [site_id], time_grain: month}
+  numerator:
+    name: closed_on_time
+    source: slv_hse_corrective_actions
+    aggregate: count
+    column: action_id
+    filters: [{column: closed_on_time, op: "=", value: true}]
+    time_column: due_date
+  denominator:
+    name: due
+    source: slv_hse_corrective_actions
+    aggregate: count
+    column: action_id
+    time_column: due_date
+  constant: 100
+  output: ca_closure_rate
+  round: 1
+  owner: HSE analytics
+
+- name: audit_completion_rate
+  title: Audit completion rate
+  definition: Audits completed as a share of audits planned, by site and month.
+  shape: ratio
+  grain: {columns: [site_id], time_grain: month}
+  numerator:
+    name: audits_completed
+    source: slv_hse_audits
+    aggregate: count
+    column: audit_id
+    filters: [{column: status, op: "=", value: completed}]
+    time_column: planned_date
+  denominator:
+    name: audits_planned
+    source: slv_hse_audits
+    aggregate: count
+    column: audit_id
+    time_column: planned_date
+  constant: 100
+  output: audit_completion_rate
+  round: 1
+  owner: HSE analytics
+
+- name: training_compliance
+  title: Training compliance
+  definition: Required trainings that are valid, as a share of all required trainings, by site and month.
+  shape: ratio
+  grain: {columns: [site_id], time_grain: month}
+  numerator:
+    name: valid_trainings
+    source: slv_hse_training
+    aggregate: count
+    column: training_id
+    filters: [{column: is_valid, op: "=", value: true}]
+    time_column: due_date
+  denominator:
+    name: required_trainings
+    source: slv_hse_training
+    aggregate: count
+    column: training_id
+    time_column: due_date
+  constant: 100
+  output: training_compliance
+  round: 1
+  owner: HSE analytics

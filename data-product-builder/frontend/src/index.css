@@ -1,0 +1,134 @@
+@import "tailwindcss";
+
+/* Tokens for the GEA Data Product Builder: see DESIGN.md. Dark mode follows the system unless the page sets
+   data-theme. */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+@theme {
+  --font-sans: "Instrument Sans Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono Variable", ui-monospace, "SF Mono", Menlo, monospace;
+  --color-ink: var(--ink);
+  --color-soft: var(--soft);
+  --color-line: var(--line);
+  --color-ground: var(--ground);
+  --color-surface: var(--surface);
+  --color-raised: var(--raised);
+  --color-brand: var(--brand);
+  --color-brand-strong: var(--brand-strong);
+  --color-brand-ink: var(--brand-ink);
+  --color-accent: var(--accent);
+  --color-tint: var(--tint);
+  --color-band: var(--band);
+  --color-band-ink: var(--band-ink);
+  --color-band-soft: var(--band-soft);
+  --color-ok: var(--ok);
+  --color-warn: var(--warn);
+  --color-bad: var(--bad);
+  --radius-control: 8px;
+  --radius-card: 10px;
+}
+
+:root {
+  --ink: #10152a;
+  --soft: #575d75;
+  --line: #e2e4ee;
+  --ground: #f4f5f9;
+  --surface: #ffffff;
+  --raised: #eff0f6;
+  --brand: #0303b8;          /* GEA logo blue */
+  --brand-strong: #02028f;
+  --brand-ink: #ffffff;
+  --accent: #0303b8;
+  --tint: #ebebfb;
+  --band: #0303b8;           /* the sidebar */
+  --band-ink: #ffffff;
+  --band-soft: #c9c9f6;
+  --ok: #11734a;
+  --warn: #9a5400;
+  --bad: #b42318;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ink: #e7e9f4;
+    --soft: #9ea3bf;
+    --line: #2a2e48;
+    --ground: #0b0d19;
+    --surface: #131627;
+    --raised: #1b1e35;
+    --brand: #3b3bf0;
+    --brand-strong: #5555ff;
+    --brand-ink: #ffffff;
+    --accent: #a9a9ff;
+    --tint: #1d1f4a;
+    --band: #07076e;
+    --band-ink: #ffffff;
+    --band-soft: #b4b4ee;
+    --ok: #4cc38a;
+    --warn: #f0b155;
+    --bad: #f47067;
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme="dark"] {
+  --ink: #e7e9f4;
+  --soft: #9ea3bf;
+  --line: #2a2e48;
+  --ground: #0b0d19;
+  --surface: #131627;
+  --raised: #1b1e35;
+  --brand: #3b3bf0;
+  --brand-strong: #5555ff;
+  --brand-ink: #ffffff;
+  --accent: #a9a9ff;
+  --tint: #1d1f4a;
+  --band: #07076e;
+  --band-ink: #ffffff;
+  --band-soft: #b4b4ee;
+  --ok: #4cc38a;
+  --warn: #f0b155;
+  --bad: #f47067;
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--ground);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.5;
+  font-feature-settings: "tnum" 1;
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* A new card rises into place; nothing else moves on its own. */
+@keyframes arrive {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+
+.arrive {
+  animation: arrive 160ms ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .arrive {
+    animation: none;
+  }
+}

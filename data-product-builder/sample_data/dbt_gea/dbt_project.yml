@@ -1,0 +1,27 @@
+name: dbt_gea
+version: "1.0.0"
+config-version: 2
+profile: dbt_gea
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+test-paths: ["tests"]
+
+# Medallion layers. Bronze is the raw data as it arrived: tables in Unity Catalog made by sql/02_bronze_sample_data.sql
+# (locally, the seeds), read as dbt sources. Silver is cleaned and typed; gold is the business KPIs that data
+# products publish. Each layer is its own schema in the catalog.
+models:
+  dbt_gea:
+    silver:
+      +materialized: view
+      +schema: silver
+    gold:
+      +materialized: table
+      +schema: gold
+      +persist_docs: {relation: true, columns: true}   # the contract's descriptions, as table and column comments
+
+# Only for local mode: on Databricks the bronze tables come from the SQL scripts, so dbt runs without seeds.
+seeds:
+  dbt_gea:
+    +schema: bronze

@@ -1,0 +1,886 @@
+{
+ "hse_dev": {
+  "comment": "HSE data products, development (sample).",
+  "schemas": {
+   "bronze": {
+    "comment": "Raw data as it arrived from Quentic.",
+    "tables": {
+     "brz_hse_sites": {
+      "comment": "The raw site list.",
+      "columns": [
+       [
+        "site_id",
+        "string",
+        "The site code.",
+        false
+       ],
+       [
+        "site_name",
+        "string",
+        "",
+        false
+       ],
+       [
+        "region",
+        "string",
+        "",
+        false
+       ],
+       [
+        "country",
+        "string",
+        "",
+        false
+       ]
+      ]
+     },
+     "brz_hse_incidents": {
+      "comment": "The raw incident records.",
+      "columns": [
+       [
+        "incident_id",
+        "int",
+        "",
+        false
+       ],
+       [
+        "site_id",
+        "string",
+        "",
+        false
+       ],
+       [
+        "incident_date",
+        "date",
+        "",
+        false
+       ],
+       [
+        "incident_type",
+        "string",
+        "injury, illness, first_aid or near_miss",
+        false
+       ],
+       [
+        "is_recordable",
+        "boolean",
+        "",
+        false
+       ],
+       [
+        "is_lost_time",
+        "boolean",
+        "",
+        false
+       ],
+       [
+        "days_lost",
+        "int",
+        "",
+        false
+       ],
+       [
+        "reported_by",
+        "string",
+        "Who reported it. Personal data.",
+        true
+       ]
+      ]
+     },
+     "brz_hse_hours_worked": {
+      "comment": "Raw hours worked per site per month.",
+      "columns": [
+       [
+        "site_id",
+        "string",
+        "",
+        false
+       ],
+       [
+        "work_month",
+        "date",
+        "",
+        false
+       ],
+       [
+        "hours_worked",
+        "int",
+        "",
+        false
+       ]
+      ]
+     }
+    }
+   },
+   "silver": {
+    "comment": "Cleaned and typed, built by dbt.",
+    "tables": {
+     "slv_hse_sites": {
+      "comment": "One row per site.",
+      "columns": [
+       [
+        "site_id",
+        "string",
+        "",
+        false
+       ],
+       [
+        "site_name",
+        "string",
+        "",
+        false
+       ],
+       [
+        "region",
+        "string",
+        "",
+        false
+       ],
+       [
+        "country",
+        "string",
+        "",
+        false
+       ]
+      ]
+     },
+     "slv_hse_incidents": {
+      "comment": "One row per incident, typed and cleaned.",
+      "columns": [
+       [
+        "incident_id",
+        "int",
+        "",
+        false
+       ],
+       [
+        "site_id",
+        "string",
+        "",
+        false
+       ],
+       [
+        "incident_date",
+        "date",
+        "",
+        false
+       ],
+       [
+        "incident_type",
+        "string",
+        "injury, illness, first_aid or near_miss",
+        false
+       ],
+       [
+        "is_recordable",
+        "boolean",
+        "",
+        false
+       ],
+       [
+        "is_lost_time",
+        "boolean",
+        "",
+        false
+       ],
+       [
+        "days_lost",
+        "int",
+        "",
+        false
+       ],
+       [
+        "reported_by",
+        "string",
+        "Who reported it. Personal data.",
+        true
+       ]
+      ]
+     },
+     "slv_hse_hours_worked": {
+      "comment": "Hours worked, one row per site per month.",
+      "columns": [
+       [
+        "site_id",
+        "string",
+        "",
+        false
+       ],
+       [
+        "work_month",
+        "date",
+        "",
+        false
+       ],
+       [
+        "hours_worked",
+        "int",
+        "",
+        false
+       ]
+      ]
+     }
+    }
+   },
+   "gold": {
+    "comment": "Business KPIs, one per data product.",
+    "tables": {}
+   }
+  }
+ },
+ "gea_dev": {
+  "comment": "GEA safety data, development (synthetic sample, shaped like the GEA standards DDL).",
+  "schemas": {
+   "bronze": {
+    "comment": "Raw data as it arrived (synthetic).",
+    "tables": {
+     "brz_gea_org_units": {
+      "comment": "GEA's organisational units (org_unit_mapping) - the group, its divisions and their plants, as a nested set.",
+      "columns": [
+       [
+        "id",
+        "int",
+        "",
+        false
+       ],
+       [
+        "name",
+        "string",
+        "",
+        false
+       ],
+       [
+        "parent_org_id",
+        "int",
+        "",
+        false
+       ],
+       [
+        "lft",
+        "int",
+        "",
+        false
+       ],
+       [
+        "rgt",
+        "int",
+        "",
+        false
+       ],
+       [
+        "level",
+        "int",
+        "",
+        false
+       ]
+      ]
+     },
+     "brz_gea_incidents": {
+      "comment": "Safety events as reported (incident_data) - near misses, unsafe conditions, injuries and damage.",
+      "columns": [
+       [
+        "id",
+        "int",
+        "",
+        false
+       ],
+       [
+        "is_closed",
+        "int",
+        "",
+        false
+       ],
+       [
+        "cost",
+        "double",
+        "",
+        false
+       ],
+       [
+        "event_with_consequences",
+        "int",
+        "",
+        false
+       ],
+       [
+        "observation_type_id",
+        "int",
+        "",
+        false
+       ],
+       [
+        "observation_type",
+        "string",
+        "",
+        false
+       ],
+       [
+        "observation_type_group_id",
+        "int",
+        "",
+        false
+       ],
+       [
+        "observation_type_group",
+        "string",
+        "",
+        false
+       ],
+       [
+        "organisational_unit_id",
+        "int",
+        "",
+        false
+       ],
+       [
+        "event_orgname",
+        "string",
+        "",
+        false
+       ],
+       [
+        "se_org_level",
+        "int",
+        "",
+        false
+       ],
+       [
+        "org_level_1_name",
+        "string",
+        "",
+        false
+       ],
+       [
+        "org_level_2_name",
+        "string",
+        "",
+        false
+       ],
+       [
+        "datetime_of_incident",
+        "timestamp",
+        "",
+        false
+       ],
+       [
+        "datetime_of_incident_tz",
+        "string",
+        "",
+        false
+       ],
+       [
+        "accident_month",
+        "string",
+        "",
+        false
+       ],
+       [
+        "fiscal_year",
+        "string",
+        "",
+        false
+       ],
+       [
+        "fiscal_quarter",
+        "int",
+        "",
+        false
+       ],
+       [
+        "country_code",
+        "string",
+        "",
+        false
+       ],
+       [
+        "created_by_id",
+        "int",
+        "",
+        true
+       ],
+       [
+        "concerned_person_type",
+        "string",
+        "",
+        false
+       ],
+       [
+        "external_name",
+        "string",
+        "",
+        true
+       ]
+      ]
+     },
+     "brz_gea_working_hours": {
+      "comment": "Hours worked and lost days per plant per month (working_hour_data).",
+      "columns": [
+       [
+        "org_level_1_name",
+        "string",
+        "",
+        false
+       ],
+       [
+        "org_level_2_name",
+        "string",
+        "",
+        false
+       ],
+       [
+        "level",
+        "int",
+        "",
+        false
+       ],
+       [
+        "organisational_unit_id",
+        "int",
+        "",
+        false
+       ],
+       [
+        "organisational_unit_name",
+        "string",
+        "",
+        false
+       ],
+       [
+        "time_of_accident",
+        "date",
+        "",
+        false
+       ],
+       [
+        "amount_employee",
+        "int",
+        "",
+        false
+       ],
+       [
+        "amount_wh_own_staff",
+        "double",
+        "",
+        false
+       ],
+       [
+        "amount_wh_temporary_worker",
+        "double",
+        "",
+        false
+       ],
+       [
+        "amount_wh_external_person",
+        "double",
+        "",
+        false
+       ],
+       [
+        "event_count",
+        "int",
+        "",
+        false
+       ],
+       [
+        "loss_day_count",
+        "int",
+        "",
+        false
+       ]
+      ]
+     },
+     "brz_gea_measures": {
+      "comment": "Corrective and preventive actions (measure_data) - open or closed, with priority and responsible unit.",
+      "columns": [
+       [
+        "measure_id",
+        "int",
+        "",
+        false
+       ],
+       [
+        "need_for_action",
+        "string",
+        "",
+        false
+       ],
+       [
+        "serial_number",
+        "string",
+        "",
+        false
+       ],
+       [
+        "priority_id",
+        "int",
+        "",
+        false
+       ],
+       [
+        "is_central_relevant",
+        "int",
+        "",
+        false
+       ],
+       [
+        "is_closed",
+        "int",
+        "",
+        false
+       ],
+       [
+        "responsible_organisational_unit_id",
+        "int",
+        "",
+        false
+       ],
+       [
+        "creator_organisational_unit_id",
+        "int",
+        "",
+        false
+       ],
+       [
+        "context",
+        "string",
+        "",
+        false
+       ],
+       [
+        "locale_code",
+        "string",
+        "",
+        false
+       ],
+       [
+        "created_on",
+        "timestamp",
+        "",
+        false
+       ]
+      ]
+     }
+    }
+   },
+   "silver": {
+    "comment": "Cleaned and typed.",
+    "tables": {
+     "slv_gea_org_units": {
+      "comment": "One row per organisational unit - the GEA group, its five divisions and their plants.",
+      "columns": [
+       [
+        "org_unit_id",
+        "int",
+        "The unit's id.",
+        false
+       ],
+       [
+        "org_unit_name",
+        "string",
+        "The unit's name.",
+        false
+       ],
+       [
+        "parent_org_unit_id",
+        "int",
+        "The unit it belongs to (empty for the group).",
+        false
+       ],
+       [
+        "org_level",
+        "string",
+        "group, division or plant",
+        false
+       ],
+       [
+        "lft",
+        "int",
+        "Nested-set left bound (units inside have lft between lft and rgt).",
+        false
+       ],
+       [
+        "rgt",
+        "int",
+        "Nested-set right bound.",
+        false
+       ]
+      ]
+     },
+     "slv_gea_incidents": {
+      "comment": "One row per safety event, typed and cleaned, with injury, recordable, lost-time and near-miss flags.",
+      "columns": [
+       [
+        "incident_id",
+        "int",
+        "The event's id.",
+        false
+       ],
+       [
+        "plant_id",
+        "int",
+        "The plant where it happened.",
+        false
+       ],
+       [
+        "plant_name",
+        "string",
+        "The plant's name.",
+        false
+       ],
+       [
+        "division",
+        "string",
+        "The GEA division the plant belongs to.",
+        false
+       ],
+       [
+        "country_code",
+        "string",
+        "The plant's country (ISO 3166 alpha-3).",
+        false
+       ],
+       [
+        "incident_at",
+        "timestamp",
+        "When it happened.",
+        false
+       ],
+       [
+        "incident_date",
+        "date",
+        "The day it happened.",
+        false
+       ],
+       [
+        "observation_type",
+        "string",
+        "near_miss, unsafe_condition, first_aid, medical_treatment, lost_time_injury or property_damage",
+        false
+       ],
+       [
+        "observation_group",
+        "string",
+        "near_miss_observation, injury or damage",
+        false
+       ],
+       [
+        "is_closed",
+        "boolean",
+        "Whether the event's follow-up is closed.",
+        false
+       ],
+       [
+        "has_consequences",
+        "boolean",
+        "Whether it led to an injury or damage.",
+        false
+       ],
+       [
+        "cost",
+        "decimal",
+        "The event's cost in EUR (empty when unknown).",
+        false
+       ],
+       [
+        "person_type",
+        "string",
+        "employee, temporary_worker, contractor or visitor",
+        false
+       ],
+       [
+        "reported_by_id",
+        "int",
+        "The person who reported it. Personal data.",
+        true
+       ],
+       [
+        "external_person_name",
+        "string",
+        "The contractor or visitor involved, if any. Personal data.",
+        true
+       ],
+       [
+        "fiscal_year",
+        "string",
+        "The fiscal year, like FY2026.",
+        false
+       ],
+       [
+        "fiscal_quarter",
+        "int",
+        "The fiscal quarter (1-4).",
+        false
+       ],
+       [
+        "is_injury",
+        "boolean",
+        "First aid, medical treatment or lost-time injury.",
+        false
+       ],
+       [
+        "is_recordable",
+        "boolean",
+        "Medical treatment or lost-time injury (recordable).",
+        false
+       ],
+       [
+        "is_lost_time",
+        "boolean",
+        "A lost-time injury.",
+        false
+       ],
+       [
+        "is_near_miss",
+        "boolean",
+        "A near miss.",
+        false
+       ]
+      ]
+     },
+     "slv_gea_working_hours": {
+      "comment": "One row per plant per month - people, hours worked, injuries and lost days.",
+      "columns": [
+       [
+        "plant_id",
+        "int",
+        "The plant.",
+        false
+       ],
+       [
+        "plant_name",
+        "string",
+        "The plant's name.",
+        false
+       ],
+       [
+        "division",
+        "string",
+        "The GEA division the plant belongs to.",
+        false
+       ],
+       [
+        "work_month",
+        "date",
+        "The month (its first day).",
+        false
+       ],
+       [
+        "employees",
+        "decimal",
+        "Headcount that month.",
+        false
+       ],
+       [
+        "hours_own_staff",
+        "decimal",
+        "Hours worked by GEA staff.",
+        false
+       ],
+       [
+        "hours_temporary_workers",
+        "decimal",
+        "Hours worked by temporary workers.",
+        false
+       ],
+       [
+        "hours_external",
+        "decimal",
+        "Hours worked by external people (contractors).",
+        false
+       ],
+       [
+        "hours_worked",
+        "decimal",
+        "All hours worked (own staff + temporary + external).",
+        false
+       ],
+       [
+        "injuries",
+        "int",
+        "Injuries that month (first aid",
+        false
+       ],
+       [
+        "lost_days",
+        "decimal",
+        "Days lost to injuries that month.",
+        false
+       ]
+      ]
+     },
+     "slv_gea_measures": {
+      "comment": "One row per corrective or preventive action.",
+      "columns": [
+       [
+        "measure_id",
+        "int",
+        "The action's id.",
+        false
+       ],
+       [
+        "serial_number",
+        "string",
+        "The action's number, like M-00042.",
+        false
+       ],
+       [
+        "action_text",
+        "string",
+        "What needs to be done.",
+        false
+       ],
+       [
+        "priority",
+        "string",
+        "high, medium or low",
+        false
+       ],
+       [
+        "is_closed",
+        "boolean",
+        "Whether the action is done.",
+        false
+       ],
+       [
+        "is_central",
+        "boolean",
+        "Whether it's relevant across GEA.",
+        false
+       ],
+       [
+        "plant_id",
+        "int",
+        "The plant responsible for it.",
+        false
+       ],
+       [
+        "created_by_plant_id",
+        "int",
+        "The plant that raised it.",
+        false
+       ],
+       [
+        "source",
+        "string",
+        "What raised it: incident, audit or inspection.",
+        false
+       ],
+       [
+        "created_at",
+        "timestamp",
+        "When it was raised.",
+        false
+       ],
+       [
+        "created_date",
+        "date",
+        "The day it was raised.",
+        false
+       ]
+      ]
+     }
+    }
+   }
+  }
+ }
+}
